@@ -4,7 +4,7 @@
 window.VLU_QUIZZES = [
   {
     "id": "bhm3-25-mau",
-    "title": "Bệnh học miệng – hàm mặt 3 — Đề mẫu 25 câu gốc",
+    "title": "BHM3 - Đề giữa kì 25 câu",
     "subject": "261_71DEOP40033_01 • Khoa Răng Hàm Mặt",
     "description": "Bộ 25 câu trắc nghiệm trích nguyên bản từ đề mẫu gốc (sắp xếp theo đúng thứ tự câu 1–25), có kèm hình ảnh lâm sàng/X-quang, lời giải chi tiết và link tài liệu Google Drive.",
     "driveFolderUrl": "https://drive.google.com/drive/folders/1m-qSeIRHNEJXyp4jSVzeN5A-xOc15Sxb",
@@ -759,7 +759,7 @@ window.VLU_QUIZZES = [
   },
   {
     "id": "bhm3-80-clo",
-    "title": "Bệnh học miệng – hàm mặt 3 — Bộ đề ôn thi 80 câu chuẩn CLO",
+    "title": "BHM3 - Đề ôn thi 80 câu theo CLO",
     "subject": "261_71DEOP40033_01 • Khoa Răng Hàm Mặt",
     "description": "Khớp ma trận ĐCCT (CLO 1: 12, CLO 2: 23, CLO 3: 33, CLO 4: 12), tích hợp 25 câu đề mẫu gốc (***), kèm lời giải chi tiết và link trích dẫn trực tiếp tới từng file tài liệu trên Google Drive.",
     "driveFolderUrl": "https://drive.google.com/drive/folders/1m-qSeIRHNEJXyp4jSVzeN5A-xOc15Sxb",
