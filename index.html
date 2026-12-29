@@ -18,6 +18,9 @@
         <button type="button" class="nav-btn active" id="navHomeBtn" data-view="home">
           Làm bài
         </button>
+        <button type="button" class="nav-btn" id="navLeaderboardBtn" data-view="leaderboard">
+          Bảng xếp hạng
+        </button>
         <button type="button" class="nav-btn" id="navStatsBtn" data-view="stats">
           Thống kê
         </button>
@@ -216,6 +219,7 @@
 
           <div class="result-actions">
             <button type="button" class="btn btn-primary" id="retryQuizBtn">Làm lại đề này</button>
+            <button type="button" class="btn btn-navy" id="resultGoLeaderboardBtn">Bảng xếp hạng</button>
             <button type="button" class="btn btn-secondary" id="resultGoHomeBtn">Về trang chủ</button>
             <button type="button" class="btn btn-ghost" id="resultGoHistoryBtn">Xem lịch sử</button>
           </div>
@@ -239,7 +243,50 @@
       </div>
     </section>
 
-    <!-- VIEW 4: STATS -->
+    <!-- VIEW 4: LEADERBOARD -->
+    <section id="viewLeaderboard" class="view" aria-labelledby="leaderboardHeading">
+      <div class="card lb-header-card">
+        <div class="lb-title-row">
+          <div>
+            <h2 id="leaderboardHeading">Bảng xếp hạng</h2>
+            <p class="muted-text">Xếp hạng theo điểm cao nhất, đồng điểm ưu tiên thời gian làm nhanh hơn.</p>
+          </div>
+          <div class="lb-mode-pills" id="lbModePills">
+            <button type="button" class="pill active" data-lb-mode="best">Điểm cao nhất / người</button>
+            <button type="button" class="pill" data-lb-mode="all">Tất cả lượt làm</button>
+          </div>
+        </div>
+        <div class="lb-quiz-tabs" id="lbQuizTabs" role="tablist" aria-label="Chọn đề xem bảng xếp hạng"></div>
+      </div>
+
+      <div id="lbEmptyState" class="card empty-state" hidden>
+        Chưa có thí sinh nào hoàn thành đề này. Hãy là người đầu tiên lên bảng xếp hạng!
+      </div>
+
+      <div id="lbContent" class="lb-content">
+        <div class="lb-podium" id="lbPodium"></div>
+        <div class="card lb-table-card">
+          <div class="lb-table-wrap">
+            <table class="lb-table">
+              <thead>
+                <tr>
+                  <th>Hạng</th>
+                  <th>Thí sinh</th>
+                  <th>Điểm</th>
+                  <th>Đúng</th>
+                  <th>Thời gian</th>
+                  <th>Ngày nộp</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="lbTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: STATS -->
     <section id="viewStats" class="view" aria-labelledby="statsHeading">
       <div class="card stats-page-header">
         <div class="stats-title-row">

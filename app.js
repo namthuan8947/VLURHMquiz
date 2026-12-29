@@ -12,6 +12,8 @@
   // Application state
   const state = {
     selectedQuizId: QUIZZES[0] ? QUIZZES[0].id : null,
+    leaderboardQuizId: QUIZZES[0] ? QUIZZES[0].id : null,
+    leaderboardMode: 'best',
     activeSession: null, // { quizId, quizTitle, studentName, studentCode, questions, answers, flagged, currentIndex, startedAt, elapsedSec }
     timerId: null,
     viewingRecord: null,
@@ -27,6 +29,7 @@
     home: $('viewHome'),
     quiz: $('viewQuiz'),
     result: $('viewResult'),
+    leaderboard: $('viewLeaderboard'),
     stats: $('viewStats'),
     history: $('viewHistory')
   };
@@ -198,6 +201,7 @@
     });
 
     $('navHomeBtn').classList.toggle('active', viewName === 'home' || viewName === 'quiz');
+    $('navLeaderboardBtn').classList.toggle('active', viewName === 'leaderboard');
     $('navStatsBtn').classList.toggle('active', viewName === 'stats');
     $('navHistoryBtn').classList.toggle('active', viewName === 'history');
 
@@ -276,6 +280,136 @@
     recentWrap.querySelectorAll('.recent-item').forEach((item) => {
       item.addEventListener('click', () => {
         const rec = loadHistory().find((r) => r.id === item.dataset.recordId);
+        if (rec) openResultView(rec);
+      });
+    });
+  }
+
+  // Leaderboard View
+  function compareAttempts(a, b) {
+    if (b.score10 !== a.score10) return b.score10 - a.score10;
+    const durA = a.durationSec || 999999;
+    const durB = b.durationSec || 999999;
+    if (durA !== durB) return durA - durB;
+    return new Date(a.completedAt).getTime() - new Date(b.completedAt).getTime();
+  }
+
+  function renderLeaderboardView(focusQuizId) {
+    const history = loadHistory();
+    updateHeaderBadge();
+
+    // Build list of quizzes (current quizzes + any archived quizId present in history)
+    const quizList = QUIZZES.map((q) => ({ id: q.id, title: q.title }));
+    history.forEach((r) => {
+      if (!quizList.some((q) => q.id === r.quizId)) {
+        quizList.push({ id: r.quizId, title: r.quizTitle });
+      }
+    });
+
+    if (focusQuizId && quizList.some((q) => q.id === focusQuizId)) {
+      state.leaderboardQuizId = focusQuizId;
+    } else if (!state.leaderboardQuizId || !quizList.some((q) => q.id === state.leaderboardQuizId)) {
+      state.leaderboardQuizId = quizList[0] ? quizList[0].id : null;
+    }
+
+    // Render quiz tabs
+    const tabsWrap = $('lbQuizTabs');
+    tabsWrap.innerHTML = quizList.map((q) => {
+      const count = history.filter((r) => r.quizId === q.id).length;
+      const active = q.id === state.leaderboardQuizId;
+      return `
+        <button type="button" class="lb-quiz-tab ${active ? 'active' : ''}" role="tab" aria-selected="${active}" data-lb-quiz="${escapeHtml(q.id)}">
+          <span>${escapeHtml(q.title)}</span>
+          <span class="lb-tab-count">${count}</span>
+        </button>
+      `;
+    }).join('');
+
+    tabsWrap.querySelectorAll('[data-lb-quiz]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.leaderboardQuizId = btn.dataset.lbQuiz;
+        renderLeaderboardView();
+      });
+    });
+
+    document.querySelectorAll('#lbModePills .pill').forEach((p) => {
+      p.classList.toggle('active', p.dataset.lbMode === state.leaderboardMode);
+    });
+
+    const quizRecords = history.filter((r) => r.quizId === state.leaderboardQuizId);
+    let ranked = [];
+
+    if (state.leaderboardMode === 'best') {
+      const bestByUser = new Map();
+      quizRecords.forEach((rec) => {
+        const key = `${(rec.studentName || '').trim().toLowerCase()}|${(rec.studentCode || '').trim().toLowerCase()}`;
+        const existing = bestByUser.get(key);
+        if (!existing || compareAttempts(rec, existing) < 0) {
+          bestByUser.set(key, rec);
+        }
+      });
+      ranked = Array.from(bestByUser.values()).sort(compareAttempts);
+    } else {
+      ranked = quizRecords.slice().sort(compareAttempts);
+    }
+
+    const isEmpty = ranked.length === 0;
+    $('lbEmptyState').hidden = !isEmpty;
+    $('lbContent').hidden = isEmpty;
+    if (isEmpty) return;
+
+    const currentUser = loadLastUser();
+    const currentKey = currentUser && currentUser.name
+      ? `${currentUser.name.trim().toLowerCase()}|${(currentUser.code || '').trim().toLowerCase()}`
+      : '';
+
+    // Top 3 podium
+    const top3 = ranked.slice(0, 3);
+    $('lbPodium').innerHTML = top3.map((rec, idx) => {
+      const rank = idx + 1;
+      const medal = rank === 1 ? '🥇' : rank === 2 ? '🥈' : '🥉';
+      return `
+        <div class="podium-card rank-${rank}">
+          <div class="podium-medal" aria-label="Hạng ${rank}">${medal}</div>
+          <div class="podium-name">${escapeHtml(rec.studentName)}</div>
+          ${rec.studentCode ? `<div class="podium-code">${escapeHtml(rec.studentCode)}</div>` : ''}
+          <div class="podium-score">${rec.score10.toFixed(1)} đ</div>
+          <div class="podium-meta">${rec.correctCount}/${rec.totalQuestions} đúng • <span class="mono">${formatDuration(rec.durationSec)}</span></div>
+        </div>
+      `;
+    }).join('');
+
+    // Full table
+    const tbody = $('lbTableBody');
+    tbody.innerHTML = ranked.map((rec, idx) => {
+      const rank = idx + 1;
+      const recKey = `${(rec.studentName || '').trim().toLowerCase()}|${(rec.studentCode || '').trim().toLowerCase()}`;
+      const isMe = Boolean(currentKey && recKey === currentKey);
+      const rankClass = rank <= 3 ? `r${rank}` : '';
+      return `
+        <tr class="${isMe ? 'is-me' : ''}">
+          <td><span class="lb-rank-badge ${rankClass}">#${rank}</span></td>
+          <td>
+            <div class="lb-student-cell">
+              <span class="lb-mini-avatar">${escapeHtml(getInitials(rec.studentName))}</span>
+              <div>
+                <strong>${escapeHtml(rec.studentName)}</strong>${isMe ? '<span class="lb-you-tag">Bạn</span>' : ''}
+                ${rec.studentCode ? `<div class="muted-small">${escapeHtml(rec.studentCode)}</div>` : ''}
+              </div>
+            </div>
+          </td>
+          <td><span class="score-pill ${scoreTier(rec.score10)}">${rec.score10.toFixed(1)} / 10</span></td>
+          <td><strong>${rec.correctCount}</strong> / ${rec.totalQuestions}</td>
+          <td class="mono">${formatDuration(rec.durationSec)}</td>
+          <td class="muted-small">${formatDateTime(rec.completedAt)}</td>
+          <td><button type="button" class="btn btn-secondary btn-sm" data-lb-view="${escapeHtml(rec.id)}">Xem bài</button></td>
+        </tr>
+      `;
+    }).join('');
+
+    tbody.querySelectorAll('[data-lb-view]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const rec = loadHistory().find((r) => r.id === btn.dataset.lbView);
         if (rec) openResultView(rec);
       });
     });
@@ -1057,6 +1191,27 @@
       }, 'Đăng xuất');
     });
 
+    $('navLeaderboardBtn').addEventListener('click', () => {
+      if (state.activeSession) {
+        openModal('Thoát bài làm đang mở?', 'Tiến độ bài làm hiện tại sẽ không được lưu nếu bạn chuyển sang bảng xếp hạng.', () => {
+          stopTimer();
+          state.activeSession = null;
+          renderLeaderboardView();
+          showView('leaderboard');
+        }, 'Chuyển trang');
+        return;
+      }
+      renderLeaderboardView();
+      showView('leaderboard');
+    });
+
+    document.querySelectorAll('#lbModePills .pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        state.leaderboardMode = pill.dataset.lbMode;
+        renderLeaderboardView();
+      });
+    });
+
     $('navStatsBtn').addEventListener('click', () => {
       if (state.activeSession) {
         openModal('Thoát bài làm đang mở?', 'Tiến độ bài làm hiện tại sẽ không được lưu nếu bạn chuyển sang trang thống kê.', () => {
@@ -1182,6 +1337,12 @@
         $('shuffleQuestions').checked,
         $('shuffleOptions').checked
       );
+    });
+
+    $('resultGoLeaderboardBtn').addEventListener('click', () => {
+      const qid = state.viewingRecord ? state.viewingRecord.quizId : null;
+      renderLeaderboardView(qid);
+      showView('leaderboard');
     });
 
     $('resultGoHomeBtn').addEventListener('click', () => {
