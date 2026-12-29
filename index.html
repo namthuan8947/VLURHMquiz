@@ -60,7 +60,6 @@
         <div class="card setup-card">
           <div class="card-header">
             <h2>Chọn đề trắc nghiệm</h2>
-            <p>Chọn bộ đề bên dưới và nhấn bắt đầu để làm bài.</p>
           </div>
 
           <form id="startQuizForm" novalidate>
@@ -230,7 +229,6 @@
         <div class="review-header">
           <div>
             <h3>Chi tiết bài làm</h3>
-            <p class="muted-text">Xem lại đáp án bạn đã chọn và lời giải cho từng câu hỏi.</p>
           </div>
           <div class="filter-pills" id="reviewFilterPills">
             <button type="button" class="pill active" data-filter="all">Tất cả</button>
@@ -249,7 +247,6 @@
         <div class="lb-title-row">
           <div>
             <h2 id="leaderboardHeading">Bảng xếp hạng</h2>
-            <p class="muted-text">Xếp hạng theo điểm cao nhất, đồng điểm ưu tiên thời gian làm nhanh hơn.</p>
           </div>
           <div class="lb-mode-pills" id="lbModePills">
             <button type="button" class="pill active" data-lb-mode="best">Điểm cao nhất / người</button>
@@ -292,7 +289,6 @@
         <div class="stats-title-row">
           <div>
             <h2 id="statsHeading">Thống kê chi tiết</h2>
-            <p class="muted-text">Phân tích điểm số, tiến độ ôn tập, độ chính xác theo CLO/chủ đề và các câu hay sai.</p>
           </div>
           <div class="stats-filters">
             <select id="statsQuizFilter" aria-label="Lọc theo đề thi"></select>
@@ -348,20 +344,18 @@
         <div class="card">
           <div class="card-header-row">
             <h3>Các câu hay làm sai / bỏ trống nhất</h3>
-            <span class="muted-small">Nhấn vào link tài liệu để ôn lại ngay</span>
           </div>
           <div id="statsWeakQuestions" class="weak-list"></div>
         </div>
       </div>
     </section>
 
-    <!-- VIEW 5: HISTORY -->
+    <!-- VIEW 6: HISTORY -->
     <section id="viewHistory" class="view" aria-labelledby="historyHeading">
       <div class="card history-card">
         <div class="history-header">
           <div>
             <h2 id="historyHeading">Lịch sử làm bài</h2>
-            <p class="muted-text">Dữ liệu được lưu cục bộ trên trình duyệt của bạn (localStorage).</p>
           </div>
           <div class="history-actions">
             <button type="button" class="btn btn-secondary btn-sm" id="exportHistoryBtn">Xuất CSV</button>
@@ -383,13 +377,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>VLU Quiz — Ứng dụng trắc nghiệm tĩnh chạy mượt trên GitHub Pages</span>
-      <span class="footer-dot">•</span>
-      <span>Dữ liệu lưu tự động trên trình duyệt</span>
-    </div>
-  </footer>
+  <div class="app-version" aria-label="Phiên bản ứng dụng">v1.0.0</div>
 
   <!-- Confirm Modal -->
   <div class="modal-backdrop" id="confirmModal" hidden>
@@ -407,7 +395,6 @@
   <div class="modal-backdrop" id="loginModal" hidden>
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
       <h3 id="loginModalTitle">Đăng nhập</h3>
-      <p>Nhập thông tin của bạn để tự động điền khi làm bài và đồng bộ thống kê.</p>
       <form id="loginForm" novalidate>
         <div class="form-group">
           <label for="loginNameInput">Họ và tên <span class="required">*</span></label>

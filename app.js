@@ -763,10 +763,9 @@
     const mediaWrap = $('questionMedia');
     if (q.images && q.images.length) {
       mediaWrap.hidden = false;
-      mediaWrap.innerHTML = q.images.map((src, i) => `
+      mediaWrap.innerHTML = q.images.map((src) => `
         <figure class="question-figure">
           <img src="${escapeHtml(src)}" alt="Hình minh họa câu ${currentIndex + 1}" loading="lazy" data-zoom-src="${escapeHtml(src)}" />
-          <figcaption>Nhấn vào ảnh để phóng to</figcaption>
         </figure>
       `).join('');
       mediaWrap.querySelectorAll('[data-zoom-src]').forEach((img) => {

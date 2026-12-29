@@ -1871,25 +1871,19 @@ input.input-error {
   gap: 10px;
 }
 
-/* Footer */
-.site-footer {
-  border-top: 1px solid var(--border);
-  background: #FFFFFF;
-  padding: 16px 0;
-  font-size: 0.82rem;
+/* App Version Corner Badge */
+.app-version {
+  position: fixed;
+  right: 12px;
+  bottom: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   color: var(--text-muted);
-}
-
-.footer-inner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.footer-dot {
-  opacity: 0.5;
+  opacity: 0.65;
+  pointer-events: none;
+  user-select: none;
+  z-index: 20;
 }
 
 /* Modal */
