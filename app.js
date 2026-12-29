@@ -229,7 +229,6 @@
         >
           <div>
             <div class="quiz-option-title">${escapeHtml(quiz.title)}</div>
-            <div class="quiz-option-desc">${escapeHtml(quiz.description)}</div>
             <div class="quiz-option-meta">
               <span class="meta-chip">${escapeHtml(quiz.subject)}</span>
               <span class="meta-chip">${quiz.questions.length} câu hỏi</span>

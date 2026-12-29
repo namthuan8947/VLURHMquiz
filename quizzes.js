@@ -3,6 +3,761 @@
  */
 window.VLU_QUIZZES = [
   {
+    "id": "bhm3-25-mau",
+    "title": "Bệnh học miệng – hàm mặt 3 — Đề mẫu 25 câu gốc",
+    "subject": "261_71DEOP40033_01 • Khoa Răng Hàm Mặt",
+    "description": "Bộ 25 câu trắc nghiệm trích nguyên bản từ đề mẫu gốc (sắp xếp theo đúng thứ tự câu 1–25), có kèm hình ảnh lâm sàng/X-quang, lời giải chi tiết và link tài liệu Google Drive.",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1m-qSeIRHNEJXyp4jSVzeN5A-xOc15Sxb",
+    "sourcePdfUrl": "https://drive.google.com/file/d/1G2sHRp67FZCJTGRnngwRVEBNVcePwm93/view",
+    "questions": [
+      {
+        "id": "bhm3_25_q1",
+        "num": 1,
+        "isSample": true,
+        "tag": "CLO 1 — Hoại tử xương hàm — Câu gốc 1 bộ 25 câu",
+        "question": "Một bệnh nhân chuẩn bị điều trị ung thư đầu mặt bằng xạ trị tại vùng hàm dưới. Chế độ xạ trị nào sau đây có nguy cơ dẫn tới hoại tử xương hàm cao nhất?",
+        "options": [
+          "Xạ trị trong với liều 72-80 Gy.",
+          "Xạ trị ngoài với liều 72-80 Gy.",
+          "Xạ trị trong, ngắt đoạn với liều 72-80 Gy.",
+          "Xạ trị ngoài, ngắt đoạn với liều 72-80 Gy."
+        ],
+        "answer": 0,
+        "explanation": "Cơ sở chọn đáp án A: Ở cùng mức tổng liều cao 72 đến 80 Gy, xạ trị trong hay xạ trị áp sát đặt nguồn phóng xạ trực tiếp sát màng xương hàm dưới nên tạo mật độ liều cục bộ cao nhất tại vỏ xương; đồng thời chế độ không ngắt đoạn không chia nhỏ phân liều nên làm giảm khả năng sửa chữa tổn thương dưới ngưỡng chết tế bào của mô xương lành. Loại trừ B, C và D: Xạ trị chia liều ngắt đoạn hay siêu phân liều ở mức 72 đến 80 Gy có tỷ lệ hoại tử xương hàm thấp hơn nhờ chia tổng liều thành nhiều phân liều nhỏ trong ngày; xạ trị ngoài chiếu từ xa cũng phân bố liều ít tập trung cục bộ sát bề mặt xương hàm dưới hơn xạ trị trong.",
+        "sourceText": "Bài giảng Hoại tử xương hàm của PGS.TS.BS Trần Ngọc Quảng Phi, trang 9 — nêu rõ hoại tử xương hàm hiếm gặp dưới 60 Gy, thường gặp hơn khi dùng xạ trị áp sát brachytherapy và giảm đi khi dùng xạ trị siêu phân liều hyperfractionated 72 đến 80 Gy; đối chiếu Chương 3 mục 3.2.1 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 3: Hoại tử xương hàm.pdf",
+            "url": "https://drive.google.com/file/d/16riSzOW1KBE8tffLR3YPx63rks_U9Fpp/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q2",
+        "num": 2,
+        "isSample": true,
+        "tag": "CLO 2 — Ung thư miệng – hàm mặt — Câu gốc 2 bộ 25 câu",
+        "question": "Bệnh nhân nam 63 tuổi há miệng hạn chế tăng dần 3 tháng còn 22 mm, rát nhẹ sau hàm dưới trái khi ăn cay, đã uống 2 đợt kháng sinh không cải thiện, đau tai trái và trước tai khi nhai, đeo máng nhai 3 tuần nặng hơn. Hút thuốc lá và uống rượu trên 30 năm, chưa từng nhai trầu. Răng 38 mọc kẹt, nướu trùm không sưng mủ; niêm mạc sau răng 38 đỏ, vết nứt 6 mm phủ giả mạc, sờ chắc hơn bên phải, ấn đau; niêm mạc má hai bên mềm hồng; hạch góc hàm trái 1,2 cm chắc di động; phim toàn cảnh lồi cầu và quanh thân răng 38 bình thường; bạch cầu 7,6 G/L.",
+        "options": [
+          "Viêm quanh thân răng 38 lan đến khoang cơ nhai; răng mọc kẹt còn tồn tại nên viêm tái phát sau mỗi đợt kháng sinh.",
+          "Xơ hóa dưới niêm mạc miệng; há miệng giảm dần trong nhiều tháng, kèm rát khi ăn cay ở người hút thuốc lá.",
+          "Ung thư tam giác hậu hàm xâm lấn cơ chân bướm trong; tổn thương ở niêm mạc nhỏ nhưng u lan chủ yếu xuống sâu.",
+          "Trật đĩa khớp thái dương hàm trái không hồi phục; bệnh nhân đau trước tai khi nhai và há miệng giảm dần."
+        ],
+        "answer": 2,
+        "explanation": "Cơ sở chọn đáp án C: Bệnh nhân nam lớn tuổi có yếu tố nguy cơ kinh điển là hút thuốc và uống rượu trên 30 năm, xuất hiện vết nứt nền chắc vùng tam giác hậu hàm sau răng 38 kèm khít hàm tiến triển nặng 22 mm do xâm lấn cơ chân bướm trong, đau phản xạ lên tai trái trong khi ống tai và màng nhĩ bình thường, kèm hạch góc hàm trái chắc 1,2 cm. Loại trừ A, B và D: Không phải viêm quanh thân răng vì bệnh nhân không sốt, không sưng mủ, bạch cầu 7,6 G/L bình thường, không tiêu xương quanh răng 38 và không đáp ứng 2 đợt kháng sinh; không phải xơ hóa dưới niêm mạc vì chưa từng nhai trầu và niêm mạc má hai bên mềm hồng; không phải rối loạn khớp thái dương hàm vì hai lồi cầu bình thường, khớp không kêu, sờ khớp không đau và đeo máng nhai không đỡ.",
+        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn, phần Ung thư tam giác hậu hàm và triệu chứng chỉ điểm hướng xâm lấn; đối chiếu Chương 11 mục 11.3.1 và 11.4.6 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
+            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q3",
+        "num": 3,
+        "isSample": true,
+        "tag": "CLO 4 — Tiên lượng kết quả điều trị ung thư — Câu gốc 3 bộ 25 câu",
+        "question": "Bệnh nhân nam 60 tuổi hút thuốc lá 30 năm, có vết loét 1,5 cm ở bờ lưỡi phải nền cứng, sinh thiết carcinoma tế bào gai biệt hóa vừa. CT đầu cổ ghi nhận u lưỡi 1,5 cm không lan xương, một hạch cổ phải 6,5 cm không bao quanh động mạch cảnh, chọc hút hạch có tế bào carcinoma, không có hạch cổ trái; CT ngực bụng không có di căn xa.",
+        "options": [
+          "Tiên lượng xấu dù u nguyên phát nhỏ; hạch cổ này là N3, xếp giai đoạn IVB và làm tăng nguy cơ di căn xa về sau.",
+          "Tiên lượng trung bình vì chỉ có một hạch cổ cùng bên là N1, giai đoạn III; số lượng hạch quan trọng hơn kích thước hạch.",
+          "Tiên lượng rất xấu vì hạch cổ lớn như vậy được xem là di căn xa, giai đoạn IVC; điều trị chủ yếu là chăm sóc giảm nhẹ.",
+          "Tiên lượng tốt vì u không quá 2 cm và chưa lan đến xương; hạch cổ ảnh hưởng đến cách mổ nhiều hơn là đến giai đoạn."
+        ],
+        "answer": 0,
+        "explanation": "Cơ sở chọn đáp án A: Một hạch cổ cùng bên có đường kính lớn nhất 6,5 cm, tức lớn hơn 6 cm, được xếp mức N3a theo hệ thống TNM của AJCC ấn bản 8. Dù khối u nguyên phát chỉ 1,5 cm nhưng bất kỳ T nào kèm N3 và M0 đều xếp giai đoạn IVB, mang tiên lượng xấu và nguy cơ di căn xa về sau cao. Loại trừ B, C và D: Hạch 6,5 cm vượt xa ngưỡng N1 là nhỏ hơn hoặc bằng 3 cm; hạch cổ vùng vẫn thuộc nhóm N chứ không phải di căn xa M1 nên không xếp giai đoạn IVC; tình trạng di căn hạch cổ là yếu tố quyết định mạnh nhất đến giai đoạn và tiên lượng sống còn của ung thư xoang miệng.",
+        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn và hệ thống xếp giai đoạn AJCC ấn bản 8; đối chiếu Chương 11 mục 11.7.1 và 11.8.2 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
+            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q4",
+        "num": 4,
+        "isSample": true,
+        "tag": "CLO 2 — U nang lành tính tuyến nước bọt — Câu gốc 4 bộ 25 câu",
+        "question": "Bệnh nhân nữ 21 tuổi được chẩn đoán nang nhầy do thoát nhầy tại niêm mạc môi dưới, tổn thương xuất hiện khoảng 3 tháng chưa điều trị. Đặc điểm lâm sàng nào sau đây phù hợp nhất với diễn tiến tự nhiên của tổn thương này?",
+        "options": [
+          "Khối mềm, kích thước thay đổi, có thể tự vỡ và tái phát sau một thời gian.",
+          "Khối mềm, kích thước tăng dần, dễ chảy máu khi tiếp xúc và ít khi tự xẹp.",
+          "Khối chắc, kích thước tăng chậm, bề mặt nhẵn và ít thay đổi theo thời gian.",
+          "Khối mềm, kích thước tăng khi cúi đầu, giảm khi ấn và căng trở lại khi bỏ tay."
+        ],
+        "answer": 0,
+        "explanation": "Cơ sở chọn đáp án A: Nang nhầy do thoát nhầy hay gặp ở niêm mạc môi dưới người trẻ do chấn thương cắn môi làm đứt ống tuyến nước bọt phụ; dịch nhầy thoát ra mô liên kết tạo khối mềm, ánh xanh, kích thước dao động theo chu kỳ tự vỡ rồi xẹp xuống và đầy trở lại nhiều lần. Loại trừ B, C và D: Phương án B mô tả tổn thương tăng sinh mạch như u hạt sinh mủ; phương án C mô tả u xơ kích thích môi; phương án D mô tả dị dạng tĩnh mạch có dấu hiệu làm đầy lại theo tư thế và ép xẹp.",
+        "sourceText": "Tài liệu Nang tuyến nước bọt và U tuyến nước bọt thể nang cùng Đề cương ôn tập của ThS.BS Lâm Vình Phúc, trang 1; đối chiếu Chương 4 mục 4.3.1 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 4: Nang tuyến nước bọt & U tuyến thể nang.pdf",
+            "url": "https://drive.google.com/file/d/1gc-bgOANxrk8Q29ODcTLAQ2NkQtSR67m/view"
+          },
+          {
+            "label": "Đề cương ôn tập BS Phúc.pdf",
+            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q5",
+        "num": 5,
+        "isSample": true,
+        "tag": "CLO 3 — Sang thương tiền ung thư niêm mạc miệng — Câu gốc 5 bộ 25 câu",
+        "question": "Một bệnh nhân nam 50 tuổi đến khám và được chẩn đoán lâm sàng là bạch sản dạng phẳng đồng nhất tại vùng niêm mạc má bên trái. Bệnh nhân có tiền sử hút thuốc 10 gói-năm trong 20 năm đã ngưng 1 năm và từng điều trị ung thư tuyến giáp. Hướng tiếp cận hợp lý cho bệnh nhân này là gì?",
+        "options": [
+          "Chụp MRI.",
+          "Sinh thiết dưới sự hướng dẫn từ nhuộm toluidine.",
+          "Theo dõi và tái khám sau 6 tháng.",
+          "Phẫu thuật lấy toàn bộ sang thương làm giải phẫu bệnh."
+        ],
+        "answer": 1,
+        "explanation": "Cơ sở chọn đáp án B: Bạch sản là rối loạn có tiềm năng ác tính ở khoang miệng, mọi tổn thương bạch sản tồn tại kéo dài ở bệnh nhân có yếu tố nguy cơ hút thuốc lá và tiền sử ung thư đều cần sinh thiết mô bệnh học để đánh giá mức độ loạn sản biểu mô; nhuộm mô sống xanh toluidine giúp định vị chính xác vùng bắt màu có mật độ axit nucleic cao nhất để lấy mẫu sinh thiết đại diện. Loại trừ A, C và D: Chụp MRI không có giá trị đánh giá loạn sản biểu mô niêm mạc phẳng; chỉ theo dõi 6 tháng mà chưa sinh thiết sẽ bỏ sót loạn sản hoặc ung thư tại chỗ; phẫu thuật cắt toàn bộ ngay khi chưa có kết quả mô bệnh học chưa cần thiết đối với bạch sản đồng nhất diện rộng.",
+        "sourceText": "Tài liệu DEOP3 C11 BS Ân và Sang thương tiền ung thư niêm mạc miệng của ThS.BS Nguyễn Hữu Ân, mục Chẩn đoán và hỗ trợ định vị vùng sinh thiết bằng nhuộm mô sống toluidine; đối chiếu Chương 10 mục 10.3 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 10: DEOP3_C11_BS Ân.pdf",
+            "url": "https://drive.google.com/file/d/1P8ERp4aWMVW9xGpLG5BtK8x9c8TS9zLT/view"
+          },
+          {
+            "label": "Chương 10: Sang thương tiền ung thư niêm mạc miệng.pdf",
+            "url": "https://drive.google.com/file/d/1BsmMjBeqIfND5Cj-XvvJo9pbLRSqQCr0/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q6",
+        "num": 6,
+        "isSample": true,
+        "tag": "CLO 4 — Phương pháp phòng chống và chăm sóc — Câu gốc 6 bộ 25 câu",
+        "question": "Một bệnh nhân đến thăm khám răng miệng lần đầu tại phòng nha, có tiền sử hút thuốc 20 gói-năm trong 20 năm, nhiều vết dính trên răng và viêm nha chu độ 2. Cần làm gì đầu tiên để giúp bệnh nhân này bỏ thuốc lá?",
+        "options": [
+          "Tư vấn cho bệnh nhân về lợi ích của việc bỏ thuốc lá.",
+          "Đánh giá xem bệnh nhân có sẵn sàng bỏ thuốc hay không.",
+          "Xác định tình trạng hút thuốc của bệnh nhân, gồm số lượng và cách sử dụng.",
+          "Tư vấn các phương pháp và lập kế hoạch bỏ thuốc lá."
+        ],
+        "answer": 2,
+        "explanation": "Cơ sở chọn đáp án C: Theo quy trình can thiệp cai thuốc lá chuẩn 5A của Tổ chức Y tế Thế giới và IARC áp dụng tại phòng khám nha khoa gồm Ask — Advise — Assess — Assist — Arrange, bước đầu tiên bắt buộc là Ask, tức hỏi và xác định cụ thể tình trạng hút thuốc hiện tại của bệnh nhân về số điếu mỗi ngày, loại thuốc, cách sử dụng và mức độ lệ thuộc trước khi chuyển sang bước khuyên bỏ thuốc. Thứ tự các phương án còn lại: Phương án A là bước 2 Advise khuyên bỏ thuốc; phương án B là bước 3 Assess đánh giá mức độ sẵn sàng; phương án D là bước 4 Assist hỗ trợ lập kế hoạch cai thuốc.",
+        "sourceText": "Tài liệu Phòng chống ung thư miệng của ThS.BS Nguyễn Hữu Ân và IARC Handbooks of Cancer Prevention tập 19 Oral Cancer Prevention; đối chiếu Chương 14 mục 14.2.3 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 14: Phòng chống ung thư miệng.pdf",
+            "url": "https://drive.google.com/file/d/1J2YBySfynWY5WE8TfUlE6GLtE8XIO0jq/view"
+          },
+          {
+            "label": "Chương 14: IARC Handbook 19 (Handbook19-book-final.pdf)",
+            "url": "https://drive.google.com/file/d/1HYS69uhM-nwCy5sB6JnJIQQaaB3xNQjy/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q7",
+        "num": 7,
+        "isSample": true,
+        "tag": "CLO 2 — Bất cân xứng hàm dưới — Câu gốc 7 bộ 25 câu",
+        "question": "Một bệnh nhân nam 35 tuổi đến khám vì há miệng hạn chế bắt đầu cách đây 10 năm và tiến triển tăng dần nhưng vẫn sinh hoạt bình thường. Khám há miệng hạn chế 28 mm, dấu tận cứng, đau khi sờ cực ngoài đầu lồi cầu trái. Phim toàn cảnh cho thấy hai mỏm vẹt dài và phì đại vươn cao lên trên cung gò má.",
+        "options": [
+          "Phì đại mỏm vẹt.",
+          "Ung thư miệng.",
+          "Rối loạn cơ nhai.",
+          "Rối loạn nội khớp khớp trái."
+        ],
+        "answer": 0,
+        "explanation": "Cơ sở chọn đáp án A: Phì đại mỏm vẹt là bất thường phát triển xương hàm dưới gây hạn chế há miệng tiến triển chậm, âm thầm trong nhiều năm với dấu tận cứng do mỏm vẹt quá dài chạm cơ học vào mặt sau xương gò má khi há miệng; phim toàn cảnh xác nhận rõ hình ảnh mỏm vẹt dài bất thường vươn cao vượt mức cung gò má. Loại trừ B, C và D: Ung thư miệng không diễn tiến âm thầm 10 năm với sinh hoạt bình thường; rối loạn cơ nhai tạo dấu tận mềm đàn hồi chứ không phải dấu tận cứng cơ học; rối loạn nội khớp có dấu hiệu tiếng kêu hoặc kẹt đĩa khớp cấp chứ không tạo hình ảnh mỏm vẹt phì đại trên phim toàn cảnh.",
+        "sourceText": "Tài liệu 3. Bất cân xứng hàm dưới của PGS.TS.BS Trần Ngọc Quảng Phi và giáo trình Mandibular Growth Anomalies của Obwegeser năm 2010; đối chiếu Chương 8 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 8: 3. Bất cân xứng hàm dưới.pdf",
+            "url": "https://drive.google.com/file/d/1GTOtjReYMuwh8108TwrstXlNqMTToB-U/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-13.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q8",
+        "num": 8,
+        "isSample": true,
+        "tag": "CLO 3 — U nang lành tính tuyến nước bọt — Câu gốc 8 bộ 25 câu",
+        "question": "Bệnh nhân nữ 43 tuổi có khối ở khẩu cái 2 năm lớn chậm không đau, uống kháng sinh 7 ngày không nhỏ lại. Khối 2 cm lệch một bên đường giữa khẩu cái, mật độ chắc, không phập phều, ít di động, niêm mạc phủ không loét, các răng kế cận sống, không hạch cổ. Phim quanh chóp không thấu quang chóp; CT cho thấy khối mô mềm dưới niêm mạc giới hạn rõ, xương khẩu cái kế cận lõm nhẹ không bị phá hủy. Bước tiếp theo phù hợp nhất là gì?",
+        "options": [
+          "Sinh thiết một phần khối qua đường miệng, vì u tuyến nước bọt phụ có tỉ lệ ác tính cao và phạm vi cắt phụ thuộc mô học.",
+          "Theo dõi bằng CT sau 6 tháng, vì khối lớn chậm, không đau, không loét và chưa phá hủy xương khẩu cái bên dưới.",
+          "Chọc hút kim nhỏ thay cho sinh thiết, vì sinh thiết u tuyến nước bọt có nguy cơ phá vỡ vỏ bao và gieo rắc tế bào u.",
+          "Cắt trọn khối sát bờ u rồi gửi mô bệnh học, vì lâm sàng và CT đều gợi ý u lành và khối đủ nhỏ để lấy hết một lần."
+        ],
+        "answer": 0,
+        "explanation": "Cơ sở chọn đáp án A: Khối chắc lệch một bên đường giữa khẩu cái tồn tại 2 năm với các răng kế cận tủy sống là biểu hiện kinh điển của u tuyến nước bọt phụ khẩu cái, nơi tỷ lệ ác tính cao từ 50% đến 80% và cả u ác độ thấp vẫn có thể lớn chậm không đau không loét. Khác với tuyến mang tai và tuyến dưới hàm, u tuyến nước bọt phụ khẩu cái được chỉ định sinh thiết rạch một phần sâu qua niêm mạc phủ ngay trung tâm khối để chẩn đoán mô bệnh học xác định phạm vi phẫu thuật cắt rộng hay bóc dưới màng xương. Loại trừ B, C và D: Không được chỉ theo dõi khối u tuyến nước bọt phụ chưa có mô học; nguyên tắc chống chỉ định sinh thiết mở áp dụng cho tuyến nước bọt chính chứ không cấm sinh thiết rạch tại khẩu cái vì đường rạch khẩu cái sẽ được cắt trọn cùng khối u trong thì mổ chính; không cắt trọn sát bờ u vì nếu là u ác sẽ gây diện cắt dương tính và nếu là u tuyến đa dạng sẽ dễ tái phát do rách giả vỏ.",
+        "sourceText": "Bài giảng Ung thư tuyến nước bọt ngày 24 tháng 12 năm 2026 của TS.BS Phan Văn Toàn và bài giảng U lành tuyến nước bọt; đối chiếu Chương 5 mục 5.4 và Chương 6 mục 6.4.3 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 5: U TUYEN NUOC BOT.pdf",
+            "url": "https://drive.google.com/file/d/1lcznvuRZQgsLEbeVxDwxW73M_E3wlZwA/view"
+          },
+          {
+            "label": "Chương 5: U lành tuyến nước bọt (Slide 2).pdf",
+            "url": "https://drive.google.com/file/d/1KzofVbFbRpqQDpOboL51r7nc5RwsjjwA/view"
+          },
+          {
+            "label": "Video/Tài liệu: Ung thư tuyến nước bọt.docx",
+            "url": "https://drive.google.com/file/d/1jrLvO4cHWo9boeXqEB37b_p0lRJmuXnj/view"
+          },
+          {
+            "label": "Video: Ung thư tuyến nước bọt (24/12/2026).mp4",
+            "url": "https://drive.google.com/file/d/1TG7TO_EQ0cgF2eIUJeObhftEbxc3cI1l/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-49.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q9",
+        "num": 9,
+        "isSample": true,
+        "tag": "CLO 3 — U nang lành tính xương hàm — Câu gốc 9 bộ 25 câu",
+        "question": "Bệnh nhân nữ 17 tuổi phát hiện tình cờ tổn thương xương hàm dưới trước chỉnh nha, không đau sưng tê môi, 2 năm trước ngã xe đạp xây xát vùng cằm, phim năm 12 tuổi bình thường. Các răng vùng tổn thương không sâu, không lung lay và đáp ứng bình thường với thử nghiệm lạnh. Phim X-quang và CBCT cho thấy tổn thương thấu quang một hốc len giữa các chân răng hình vỏ sò, vỏ xương liên tục, không tiêu và không di lệch chân răng.",
+        "options": [
+          "U nguyên bào men thể đơn nang; sinh thiết trước, sau đó quyết định phạm vi phẫu thuật theo kết quả mô bệnh học.",
+          "Nang chân răng ở giai đoạn còn đáp ứng lạnh; điều trị tủy các răng liên quan rồi theo dõi lành thương trên phim.",
+          "Nang xương đơn độc; mở xương thăm dò để xác định khoang rỗng không có vỏ nang, đồng thời nạo vách xương.",
+          "Nang sừng do răng; bóc trọn nang, mài xương ngoại vi và theo dõi nhiều năm vì tỉ lệ tái phát cao."
+        ],
+        "answer": 2,
+        "explanation": "Cơ sở chọn đáp án C: Bệnh nhân tuổi thiếu niên 10 đến 20 tuổi, có tiền sử chấn thương vùng cằm, phát hiện tình cờ không triệu chứng, toàn bộ răng liên quan còn tủy sống, hình ảnh X-quang đặc trưng là thấu quang một hốc len lỏi hình vỏ sò giữa các chân răng mà không làm tiêu hay di lệch chân răng là bệnh cảnh kinh điển của nang xương đơn độc hay nang xương chấn thương. Xử trí chuẩn là mở cửa sổ xương thăm dò xác định khoang rỗng không biểu mô lót và nạo nhẹ vách xương tạo chảy máu giúp hình thành cục máu đông tái tạo xương mới. Loại trừ A, B và D: Nang chân răng bắt buộc liên quan răng chết tủy; u nguyên bào men đơn nang thường liên quan thân răng ngầm và gây phồng xương hoặc tiêu chân răng; nang sừng do răng ít có tiền sử chấn thương cằm và hình ảnh đặc hiệu len chân răng không phồng ở người 17 tuổi như nang xương đơn độc.",
+        "sourceText": "Tài liệu nang xương hàm PDF của TS.BS Phan Văn Toàn và nang xương hàm của ThS.BS Bùi Khoa Phước, mục Nang xương đơn độc; đối chiếu Chương 1 mục 1.3.5 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 1: Nang xương hàm (TS.BS Phan Văn Toàn)",
+            "url": "https://drive.google.com/file/d/1SmSQ9EgCnZWnwxah4WhdW5ee5sg-qsgJ/view"
+          },
+          {
+            "label": "Chương 1: Nang xương hàm (ThS.BS Bùi Khoa Phước)",
+            "url": "https://drive.google.com/file/d/1668GyNCa7ZuwjmN0s38t9i1SnYJWf2tG/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-55.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q10",
+        "num": 10,
+        "isSample": true,
+        "tag": "CLO 4 — Phương pháp điều trị ung thư — Câu gốc 10 bộ 25 câu",
+        "question": "Bệnh nhân nữ 52 tuổi chẩn đoán carcinoma tế bào gai bờ lưỡi phải biệt hóa tốt, u 1,8 cm, độ sâu xâm lấn DOI 5 mm trên MRI, chưa lan sàn miệng và xương hàm dưới, không có hạch cổ nghi ngờ, CT ngực bình thường, cT1 N0 M0 giai đoạn I, đủ điều kiện phẫu thuật. Phương pháp điều trị phù hợp nhất để tư vấn là gì?",
+        "options": [
+          "Cắt rộng u kèm nạo vét hạch cổ dự phòng; ung thư lưỡi giai đoạn sớm vẫn có thể có hạch di căn ẩn.",
+          "Hóa – xạ trị triệt căn; ung thư lưỡi dễ di căn hạch nên cần điều trị cùng lúc u và cổ, đồng thời bảo tồn được lưỡi.",
+          "Cắt rộng u và theo dõi hạch cổ bằng khám và siêu âm; u giai đoạn I, biệt hóa tốt, khám và MRI đều không thấy hạch.",
+          "Cắt rộng u, sau đó xạ trị vùng cổ; xạ trị thay cho nạo vét hạch để giảm phẫu thuật ở bệnh nhân suy giáp."
+        ],
+        "answer": 0,
+        "explanation": "Cơ sở chọn đáp án A: Ung thư lưỡi di động có hệ bạch huyết phong phú và nguy cơ di căn hạch cổ ẩn cao vượt ngưỡng 20% ngay từ giai đoạn sớm cT1 N0 khi độ sâu xâm lấn DOI đạt từ 4 mm trở lên; ở bệnh nhân này DOI là 5 mm nên chỉ định chuẩn là phẫu thuật cắt rộng khối u bảo đảm diện cắt an toàn kèm nạo vét hạch cổ chọn lọc dự phòng. Loại trừ B, C và D: Phẫu thuật là điều trị nền tảng cho ung thư xoang miệng giai đoạn I thay vì hóa xạ trị triệt căn; chỉ theo dõi hạch cổ khi DOI đã đạt 5 mm làm giảm tỷ lệ sống còn do bỏ sót di căn ẩn theo thử nghiệm D'Cruz trên NEJM và hướng dẫn NCCN; không dùng xạ trị cổ thay thế nạo vét hạch dự phòng ở bệnh nhân đủ điều kiện phẫu thuật và suy giáp ổn định.",
+        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn và hướng dẫn NCCN Guidelines cho ung thư khoang miệng; đối chiếu Chương 11 mục 11.8.1 và 11.9 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
+            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q11",
+        "num": 11,
+        "isSample": true,
+        "tag": "CLO 3 — U nang lành tính tuyến nước bọt — Câu gốc 11 bộ 25 câu",
+        "question": "Bệnh nhân nữ 19 tuổi có khối mềm không đau ở niêm mạc môi dưới 2 tháng, tăng giảm kích thước nhiều lần, hơi xanh, không mất màu khi ấn kính. Mô bệnh học ghi nhận chất nhầy nằm trong mô liên kết, bao quanh bởi mô hạt và nhiều đại thực bào chứa nhầy, không ghi nhận lớp biểu mô lót. Chẩn đoán xác định là gì?",
+        "options": [
+          "Dị dạng tĩnh mạch.",
+          "Nang nhầy do ứ đọng.",
+          "Nang nhầy do thoát nhầy.",
+          "U nang tuyến nước bọt."
+        ],
+        "answer": 2,
+        "explanation": "Cơ sở chọn đáp án C: Tiêu chuẩn mô bệnh học vàng của nang nhầy do thoát nhầy là ổ chất nhầy nằm tự do trong mô liên kết, bao quanh bởi mô hạt viêm và các đại thực bào ăn nhầy tạo thành giả nang, hoàn toàn không có lớp biểu mô lót thành nang. Loại trừ A, B và D: Dị dạng tĩnh mạch ấn kính sẽ mất màu và mô học là khoang mạch máu chứa hồng cầu; nang nhầy do ứ đọng hay nang ống tuyến nước bọt là nang thật có lớp biểu mô lót; u nang tuyến nước bọt có biểu mô tăng sinh dạng nang hoặc nhú.",
+        "sourceText": "Tài liệu Nang tuyến nước bọt và U tuyến nước bọt thể nang cùng Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 1; đối chiếu Chương 4 mục 4.1.2 và 4.3.1 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 4: Nang tuyến nước bọt & U tuyến thể nang.pdf",
+            "url": "https://drive.google.com/file/d/1gc-bgOANxrk8Q29ODcTLAQ2NkQtSR67m/view"
+          },
+          {
+            "label": "Đề cương ôn tập BS Phúc.pdf",
+            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q12",
+        "num": 12,
+        "isSample": true,
+        "tag": "CLO 3 — Bất cân xứng hàm dưới — Câu gốc 12 bộ 25 câu",
+        "question": "Một bệnh nhân đến khám với tình trạng lệch đường giữa và cằm về bên phải, cắn ngược các răng sau bên phải và cắn phủ bình thường các răng sau bên trái. Cần phải khám hay chỉ định cận lâm sàng nào trước để xác định thêm?",
+        "options": [
+          "Chụp phim đo đầu thẳng.",
+          "Chụp phim đo đầu nghiêng.",
+          "Chụp phim toàn cảnh.",
+          "Tìm tương quan trung tâm."
+        ],
+        "answer": 3,
+        "explanation": "Cơ sở chọn đáp án D: Khi bệnh nhân lệch đường giữa và cằm kèm cắn chéo răng sau một bên, bước khám lâm sàng đầu tiên bắt buộc trước khi chụp phim X-quang là hướng dẫn hàm dưới về tương quan trung tâm nhằm phân biệt bất cân xứng giả do trượt chức năng hàm dưới sang bên vì cản trở cắn khớp với bất cân xứng xương thật sự. Loại trừ A, B và C: Các phim đo đầu thẳng, đo đầu nghiêng và phim toàn cảnh là cận lâm sàng chỉ định sau bước khám lâm sàng đánh giá tương quan trung tâm và trượt chức năng; nếu chụp phim ở tư thế lồng múi tối đa khi có trượt chức năng sẽ chẩn đoán nhầm thành lệch xương thật.",
+        "sourceText": "Tài liệu 3. Bất cân xứng hàm dưới và bài giảng YouTube Buổi 7 của PGS.TS.BS Trần Ngọc Quảng Phi, mục Bất cân xứng giả do trượt chức năng; đối chiếu Chương 8 mục 8.2 và 8.3 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 8: 3. Bất cân xứng hàm dưới.pdf",
+            "url": "https://drive.google.com/file/d/1GTOtjReYMuwh8108TwrstXlNqMTToB-U/view"
+          },
+          {
+            "label": "Video: Bất thường phát triển hàm dưới.mp4",
+            "url": "https://drive.google.com/file/d/1W19Pjn0mCAFK4207tcMkTXzVoXjAuV4p/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q13",
+        "num": 13,
+        "isSample": true,
+        "tag": "CLO 2 — Sang thương tiền ung thư niêm mạc miệng — Câu gốc 13 bộ 25 câu",
+        "question": "Một bệnh nhân đến khám răng miệng với tiền sử hút thuốc 60 gói-năm trong 30 năm, không có thói quen ăn trầu và không uống rượu bia. Sang thương tiền ung thư niêm mạc miệng nào có khả năng xuất hiện nhiều nhất?",
+        "options": [
+          "Xơ hóa dưới niêm mạc miệng.",
+          "Hồng sản.",
+          "Bạch sản.",
+          "Lichen phẳng."
+        ],
+        "answer": 2,
+        "explanation": "Cơ sở chọn đáp án C: Bạch sản là rối loạn có tiềm năng ác tính phổ biến nhất trên lâm sàng và có mối liên quan nhân quả trực tiếp mạnh nhất với thói quen hút thuốc lá kéo dài liều cao. Loại trừ A, B và D: Xơ hóa dưới niêm mạc miệng liên quan đặc hiệu với nhai trầu cau mà bệnh nhân này không có; hồng sản tuy có tỷ lệ chuyển dạng ác tính cao nhất nhưng tần suất xuất hiện rất hiếm so với bạch sản; lichen phẳng miệng có cơ chế qua trung gian miễn dịch tế bào T chứ không do hút thuốc lá.",
+        "sourceText": "Tài liệu DEOP3 C11 BS Ân của ThS.BS Nguyễn Hữu Ân và tổng quan dịch tễ Mello năm 2018; đối chiếu Chương 10 mục 10.2.5 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 10: DEOP3_C11_BS Ân.pdf",
+            "url": "https://drive.google.com/file/d/1P8ERp4aWMVW9xGpLG5BtK8x9c8TS9zLT/view"
+          },
+          {
+            "label": "Chương 10: Sang thương tiền ung thư niêm mạc miệng.pdf",
+            "url": "https://drive.google.com/file/d/1BsmMjBeqIfND5Cj-XvvJo9pbLRSqQCr0/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q14",
+        "num": 14,
+        "isSample": true,
+        "tag": "CLO 3 — U nang lành tính xương hàm — Câu gốc 14 bộ 25 câu",
+        "question": "Bệnh nhân nam 34 tuổi tái khám 12 tháng sau điều trị tủy răng 21 và 22 chẩn đoán lâm sàng nang chân răng. Hiện hết đau hẳn, không sưng, không lỗ dò, răng không lung lay, gõ không đau, miếng trám kín, khe nướu 2 đến 3 mm. So sánh phim quanh chóp trước điều trị và sau 12 tháng cho thấy ống tủy trám bít tốt và vùng thấu quang quanh chóp đã thu nhỏ rõ rệt với xương mới đang tái tạo lấp dần từ ngoại vi.",
+        "options": [
+          "Cắt chóp, trám ngược và bóc nang; vùng thấu quang còn thấy sau 12 tháng gợi ý đây là nang thật, khó tự lành.",
+          "Điều trị tủy lại hai răng; vùng thấu quang còn thấy sau 12 tháng gợi ý hệ thống ống tủy vẫn còn nhiễm khuẩn.",
+          "Mở thông giảm áp rồi bóc nang thì hai; tổn thương lớn ở hàm trên có nguy cơ lan đến hốc mũi và răng kế cận.",
+          "Tiếp tục theo dõi, khám và chụp phim lại sau 6 tháng; tổn thương lớn cần thêm thời gian để xương lấp đầy."
+        ],
+        "answer": 3,
+        "explanation": "Cơ sở chọn đáp án D: Bệnh nhân hoàn toàn không còn triệu chứng lâm sàng và trên phim quanh chóp sau 12 tháng vùng thấu quang quanh chóp lớn đã thu hẹp kích thước đáng kể kèm tăng mật độ cản quang tái tạo bè xương. Theo nguyên tắc điều trị bảo tồn tổn thương quanh chóp lớn, quá trình lấp đầy xương hoàn toàn có thể cần 2 đến 4 năm nên hướng xử trí phù hợp nhất là tiếp tục theo dõi và chụp phim đánh giá lại sau 6 tháng. Loại trừ A, B và C: Không có chỉ định phẫu thuật cắt chóp, bóc nang, mở thông giảm áp hay điều trị tủy lại khi răng không triệu chứng, trám bít ống tủy đạt chuẩn và phim chứng minh tổn thương đang lành thương tiến triển rõ.",
+        "sourceText": "Tài liệu nang xương hàm PDF của TS.BS Phan Văn Toàn, mục Nang chân răng và đáp ứng lành thương sau điều trị nội nha; đối chiếu Chương 1 mục 1.2.1 và hướng dẫn Hiệp hội Nội nha Châu Âu ESE.",
+        "citations": [
+          {
+            "label": "Chương 1: Nang xương hàm (TS.BS Phan Văn Toàn)",
+            "url": "https://drive.google.com/file/d/1SmSQ9EgCnZWnwxah4WhdW5ee5sg-qsgJ/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-56.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q15",
+        "num": 15,
+        "isSample": true,
+        "tag": "CLO 3 — Hội chứng bẩm sinh hàm mặt — Câu gốc 15 bộ 25 câu",
+        "question": "Một thai phụ có tiền sử gia đình mắc hội chứng Treacher Collins đến khám thai ở tuần thứ 16. Để thực hiện chẩn đoán xác định trước sinh thai nhi có mắc hội chứng Treacher Collins hay không, phương pháp phối hợp nào sau đây mang lại giá trị cao nhất?",
+        "options": [
+          "Đo thính lực đơn âm và chụp X-quang sọ mặt của người mẹ.",
+          "Siêu âm thai hình thái học kết hợp với xét nghiệm di truyền.",
+          "Chụp CT dựng hình 3D sọ mặt thai nhi kết hợp thử nghiệm đo thính lực.",
+          "Xét nghiệm định lượng lượng nước bọt và mồ hôi của thai nhi."
+        ],
+        "answer": 1,
+        "explanation": "Cơ sở chọn đáp án B: Hội chứng Treacher Collins di truyền trội nhiễm sắc thể thường liên quan đột biến gen TCOF1, POLR1C hoặc POLR1D. Chẩn đoán xác định trước sinh ở tuần thai thứ 16 có giá trị cao nhất là phối hợp siêu âm hình thái học thai nhi phát hiện bất thường cung gò má, hàm dưới nhỏ, khe mi nghiêng xuống và dị dạng tai ngoài cùng xét nghiệm di truyền phân tử tìm đột biến gen qua chọc ối. Loại trừ A, C và D: Đánh giá người mẹ không xác định được tình trạng di truyền của thai nhi; chống chỉ định chụp CT tia xạ cho thai nhi và không thể đo thính lực thai nhi; định lượng nước bọt và mồ hôi không liên quan đến Treacher Collins mà liên quan loạn sản ngoại bì sau sinh.",
+        "sourceText": "Tài liệu Các hội chứng dị tật bẩm sinh hàm mặt bài trình của ThS.BSCK2 Lê Trung Nghĩa, mục Hội chứng Treacher Collins; đối chiếu Chương 7 mục 7.3.2 và 7.3.3 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 7: Các hội chứng dị tật bẩm sinh hàm mặt.pdf",
+            "url": "https://drive.google.com/file/d/1Ith8C5e0uwMoqhvwiY60sdC6EL8Nb5Ic/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q16",
+        "num": 16,
+        "isSample": true,
+        "tag": "CLO 3 — Ung thư miệng – hàm mặt — Câu gốc 16 bộ 25 câu",
+        "question": "Bệnh nhân nam 64 tuổi đau xương kéo dài, mệt mỏi và thiếu máu. Phim toàn cảnh và phim sọ nghiêng cho thấy nhiều ổ tiêu xương tròn ranh giới sắc nét dạng đục lỗ không có viền xơ cứng phân bố lan tỏa ở vòm sọ và xương hàm dưới. Chẩn đoán nào cần được ưu tiên khảo sát?",
+        "options": [
+          "U nguyên bào men đa hốc.",
+          "Đa u tủy xương.",
+          "Di căn xương từ carcinoma tuyến tiền liệt.",
+          "Sarcoma xương nguyên phát hàm dưới."
+        ],
+        "answer": 1,
+        "explanation": "Cơ sở chọn đáp án B: Tam chứng lâm sàng ở người lớn tuổi gồm đau xương kéo dài, mệt mỏi thiếu máu kết hợp hình ảnh kinh điển nhiều ổ tiêu xương tròn dạng đục lỗ không viền xơ cứng đồng thời ở cả vòm sọ và xương hàm là dấu hiệu đặc trưng của đa u tủy xương. Loại trừ A, C và D: U nguyên bào men và sarcoma xương là tổn thương đơn ổ khu trú xương hàm, không tạo nhiều ổ đục lỗ lan tỏa vòm sọ kèm thiếu máu toàn thân; di căn carcinoma tuyến tiền liệt điển hình thường tạo hình ảnh đặc xương cản quang hơn là nhiều ổ đục lỗ tiêu xương thuần túy.",
+        "sourceText": "Tài liệu UNG THƯ XƯƠNG HÀM và Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 5, mục Đa u tủy xương; đối chiếu Chương 12 mục 12.4 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 12: UNG THƯ XƯƠNG HÀM.pdf",
+            "url": "https://drive.google.com/file/d/1N8XSZH7RWj7VZH1h3ZZQBqsZX0tt4Fk6/view"
+          },
+          {
+            "label": "Đề cương ôn tập BS Phúc.pdf",
+            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-61.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q17",
+        "num": 17,
+        "isSample": true,
+        "tag": "CLO 2 — Hội chứng bẩm sinh hàm mặt — Câu gốc 17 bộ 25 câu",
+        "question": "Qua thăm khám lâm sàng một bệnh nhân nữ 5 tuổi ghi nhận tai bên phải dị dạng, không có ống tai ngoài, thiểu sản xương hàm dưới và xương gò má bên phải, trong khi nửa mặt bên trái phát triển hoàn toàn bình thường. Chẩn đoán phù hợp nhất là gì?",
+        "options": [
+          "Hội chứng Treacher Collins.",
+          "Hội chứng Pierre Robin thể đối xứng hai bên.",
+          "Hội chứng loạn sản ngoại bì di truyền.",
+          "Hội chứng cung mang I."
+        ],
+        "answer": 3,
+        "explanation": "Cơ sở chọn đáp án D: Tổn thương khu trú hoàn toàn một bên phải gồm dị dạng tai ngoài, tịt ống tai ngoài, thiểu sản xương hàm dưới và xương gò má cùng bên trong khi bên trái bình thường là biểu hiện kinh điển của hội chứng cung mang I hay thiểu sản nửa mặt. Loại trừ A, B và C: Hội chứng Treacher Collins biểu hiện đối xứng hai bên; chuỗi Pierre Robin đặc trưng bởi hàm dưới nhỏ đối xứng, tụt lưỡi và khe hở vòm miệng hình chữ U; loạn sản ngoại bì di truyền đặc trưng bởi thiếu răng, tóc thưa và giảm tiết mồ hôi chứ không thiểu sản một bên mặt và không tịt ống tai ngoài.",
+        "sourceText": "Tài liệu Các hội chứng dị tật bẩm sinh hàm mặt bài trình của ThS.BSCK2 Lê Trung Nghĩa, mục Hội chứng cung mang I; đối chiếu Chương 7 mục 7.2 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 7: Các hội chứng dị tật bẩm sinh hàm mặt.pdf",
+            "url": "https://drive.google.com/file/d/1Ith8C5e0uwMoqhvwiY60sdC6EL8Nb5Ic/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-19.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q18",
+        "num": 18,
+        "isSample": true,
+        "tag": "CLO 3 — Hoại tử xương hàm — Câu gốc 18 bộ 25 câu",
+        "question": "Bệnh nhân nữ 65 tuổi đang sử dụng denosumab 6 tháng một lần để điều trị loãng xương trong 4 năm qua. Sau nhổ răng 46 xuất hiện lộ xương tại ổ nhổ kéo dài 6 tuần kích thước 5 nhân 7 mm, không đau, niêm mạc xung quanh không viêm và không chảy mủ, không tiền sử xạ trị hoặc di căn xương hàm. Theo tiêu chuẩn chẩn đoán của AAOMS 2022, nhận định nào phù hợp nhất?",
+        "options": [
+          "Chẩn đoán MRONJ giai đoạn 0 do thời gian lộ xương chưa vượt quá 8 tuần và chưa có triệu chứng đau.",
+          "Chẩn đoán MRONJ giai đoạn 1 do có tình trạng lộ xương và chưa có biểu hiện viêm nhiễm.",
+          "Loại trừ MRONJ do bệnh nhân sử dụng denosumab với liều điều trị loãng xương và chưa có biểu hiện nhiễm trùng.",
+          "Nghi ngờ MRONJ nhưng chưa đủ tiêu chuẩn chẩn đoán do thời gian lộ xương chưa vượt quá 8 tuần."
+        ],
+        "answer": 3,
+        "explanation": "Cơ sở chọn đáp án D: Theo tiêu chuẩn chẩn đoán MRONJ của AAOMS năm 2022, bắt buộc thỏa đồng thời cả 3 tiêu chí gồm đang hoặc từng dùng thuốc chống hủy xương, xương lộ hoặc đường rò thăm dò chạm xương kéo dài trên 8 tuần, và không có tiền sử xạ trị hay di căn xương hàm. Ở ca này thời gian lộ xương mới 6 tuần nên chỉ dừng ở mức nghi ngờ và cần theo dõi thêm đến qua mốc 8 tuần để xác lập chẩn đoán. Loại trừ A, B và C: Giai đoạn 0 là thể không có xương lộ; giai đoạn 1 yêu cầu đã đủ tiêu chuẩn chẩn đoán MRONJ tức phải lộ xương trên 8 tuần; liều denosumab điều trị loãng xương tuy có nguy cơ thấp hơn liều ung thư nhưng vẫn có thể gây MRONJ nên không được loại trừ.",
+        "sourceText": "Tài liệu Hoai tu xuong ham FULLTEXT và Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 4, mục Tiêu chuẩn và phân giai đoạn MRONJ theo AAOMS 2022; đối chiếu Chương 3 mục 3.3.1 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 3: Hoai_tu_xuong_ham_FULLTEXT.pdf",
+            "url": "https://drive.google.com/file/d/1fHEkeJv533PqoZQ_eW0rmZxfFfG8RX3g/view"
+          },
+          {
+            "label": "Đề cương ôn tập BS Phúc.pdf",
+            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q19",
+        "num": 19,
+        "isSample": true,
+        "tag": "CLO 3 — U nang lành tính xương hàm — Câu gốc 19 bộ 25 câu",
+        "question": "Bệnh nhân nam 46 tuổi thỉnh thoảng có vị mặn trong miệng, khẩu cái sau răng cửa hơi sưng, có khối phồng 1 cm ở đường giữa ngay sau răng 11 và 21, ấn có ít dịch trong rỉ ra. Các răng 12, 11, 21, 22 không sâu, không đổi màu, không lung lay và đáp ứng bình thường với thử nghiệm lạnh. Phim X-quang cho thấy thấu quang hình trái tim đối xứng đường giữa ngay sau chóp răng 11 và 21; chọc hút dịch trong màu vàng nhạt không mủ.",
+        "options": [
+          "Điều trị tủy răng 11 và 21 trước, sau đó bóc trọn nang, vì phẫu thuật gần chóp răng có thể làm hai răng này hoại tử tủy.",
+          "Theo dõi trên phim mỗi 12 tháng, vì hình ảnh có thể là lỗ ống răng cửa rộng sinh lý và bệnh nhân không đau khi nhai.",
+          "Bóc trọn nang và gửi giải phẫu bệnh, giữ tủy các răng cửa; thử tủy lại khi tái khám vì vùng phẫu thuật nằm gần chóp răng 11 và 21.",
+          "Điều trị tủy răng 11 vì vùng thấu quang nằm sát chóp răng này, sau đó theo dõi lành thương trên phim sau 6 và 12 tháng."
+        ],
+        "answer": 2,
+        "explanation": "Cơ sở chọn đáp án C: Thấu quang hình trái tim đối xứng đường giữa sau răng cửa trên, có triệu chứng sưng phồng khẩu cái 1 cm rỉ dịch vị mặn và toàn bộ răng cửa trên còn tủy sống là bệnh cảnh kinh điển của nang ống mũi khẩu, một nang không do răng. Nguyên tắc điều trị chuẩn là phẫu thuật bóc trọn nang gửi giải phẫu bệnh, bảo tồn tủy sống các răng cửa và theo dõi thử tủy định kỳ sau mổ. Loại trừ A, B và D: Không được điều trị tủy dự phòng trên các răng còn tủy sống vì nang không có nguồn gốc từ tủy răng; không chỉ theo dõi vì tổn thương đã phồng 1 cm và gây triệu chứng rỉ dịch mặn mạn tính, vượt quá ngưỡng lỗ ống răng cửa sinh lý.",
+        "sourceText": "Tài liệu nang xương hàm PDF của TS.BS Phan Văn Toàn và nang xương hàm của ThS.BS Bùi Khoa Phước, mục Nang ống mũi khẩu; đối chiếu Chương 1 mục 1.3.1 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 1: Nang xương hàm (TS.BS Phan Văn Toàn)",
+            "url": "https://drive.google.com/file/d/1SmSQ9EgCnZWnwxah4WhdW5ee5sg-qsgJ/view"
+          },
+          {
+            "label": "Chương 1: Nang xương hàm (ThS.BS Bùi Khoa Phước)",
+            "url": "https://drive.google.com/file/d/1668GyNCa7ZuwjmN0s38t9i1SnYJWf2tG/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-57.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q20",
+        "num": 20,
+        "isSample": true,
+        "tag": "CLO 4 — Phương pháp phòng chống và chăm sóc — Câu gốc 20 bộ 25 câu",
+        "question": "Một bệnh nhân đến khám với tình trạng miệng dơ, nhiều mảng bám, nhai chậm hơn, nuốt khó hơn, ăn kém ngon miệng và niêm mạc môi miệng khô. Tiền sử điều trị ung thư tuyến nước bọt mang tai, hiện đang xạ trị. Bệnh nhân này cần được xử trí như thế nào?",
+        "options": [
+          "Hướng dẫn vệ sinh răng miệng, thông tuyến và sử dụng thuốc tăng tiết nước bọt.",
+          "Hướng dẫn vệ sinh răng miệng, tập vận động hàm và lưỡi.",
+          "Hướng dẫn vệ sinh răng miệng, thông tuyến và tập vận động hàm và lưỡi.",
+          "Hướng dẫn vệ sinh răng miệng, giữ ẩm miệng và sử dụng nước bọt nhân tạo."
+        ],
+        "answer": 3,
+        "explanation": "Cơ sở chọn đáp án D: Bệnh nhân đang trong giai đoạn xạ trị ung thư tuyến mang tai gặp tình trạng vệ sinh răng miệng kém và khô miệng cấp gây ảnh hưởng nhai nuốt. Biện pháp chăm sóc hỗ trợ an toàn và trực tiếp nhất trong giai đoạn đang xạ trị là hướng dẫn vệ sinh răng miệng kiểm soát mảng bám, giữ ẩm niêm mạc miệng và bổ sung nước bọt nhân tạo. Loại trừ A, B và C: Tuyệt đối không thực hiện thủ thuật xâm lấn thông ống tuyến nước bọt trong khi đang xạ trị vùng tuyến mang tai nên loại ngay A và C; phương án B bỏ sót việc xử trí triệu chứng khô miệng đang làm trầm trọng thêm tình trạng nuốt khó và giảm ăn ngon miệng.",
+        "sourceText": "Bài trình chiếu Chăm sóc bệnh nhân ung thư miệng của ThS.BS Nguyễn Hữu Ân và bài báo Matsuda và cộng sự năm 2022; đối chiếu Chương 15 mục 15.2 và 15.3 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 15: Chăm sóc bệnh nhân ung thư miệng.pptx",
+            "url": "https://drive.google.com/file/d/1qP3hbCqKcFJ3vBipEPKmv6jjfdERrPmG/view"
+          },
+          {
+            "label": "Chương 15: Oral healthcare for oral cancer (Matsuda 2022).pdf",
+            "url": "https://drive.google.com/file/d/1Ce1AyteieR5kOCF_s9PmP9KxVSiqIx6_/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q21",
+        "num": 21,
+        "isSample": true,
+        "tag": "CLO 3 — Ung thư miệng – hàm mặt — Câu gốc 21 bộ 25 câu",
+        "question": "Bệnh nhân nữ 57 tuổi tái khám vì vết loét bờ lưỡi phải xuất hiện 4 tuần. Mười ngày trước vết loét đường kính 12 mm nằm đối diện múi trong răng 46 mẻ sắc; sau khi mài nhẵn múi răng và súc miệng, bệnh nhân giảm đau rõ và vết loét hiện thu nhỏ còn 5 mm, bờ phẳng, đáy sạch, nền mềm, hạch dưới hàm 7 mm mềm di động ấn đau nhẹ. Không hút thuốc, không uống rượu, không nhai trầu. Hướng xử trí phù hợp nhất ở thời điểm này là gì?",
+        "options": [
+          "Làm tế bào học chải, chỉ sinh thiết nếu kết quả bất thường; cách này ít xâm lấn, phù hợp với vết loét đang thu nhỏ.",
+          "Sinh thiết ngay trong lần khám này; loét ở bờ lưỡi đã kéo dài 4 tuần, vượt mốc 2 đến 3 tuần, và có hạch dưới hàm cùng bên.",
+          "Khám lại sau 3 tháng, sinh thiết nếu loét to hơn; loét do chấn thương cần nhiều thời gian để lành và ít có nguy cơ hóa ác.",
+          "Khám lại sau 1 đến 2 tuần, sinh thiết nếu loét chưa lành hẳn; loét đang nhỏ lại rõ sau khi loại bỏ nguyên nhân kích thích."
+        ],
+        "answer": 3,
+        "explanation": "Cơ sở chọn đáp án D: Quy tắc 2 tuần trong lâm sàng ung thư miệng được tính từ thời điểm loại bỏ nguyên nhân kích thích cơ học tại chỗ. Ở ca này, nguyên nhân mẻ múi răng 46 mới được loại bỏ cách đây 10 ngày và vết loét đã thu nhỏ nhanh từ 12 mm xuống 5 mm với nền mềm, đáy sạch, hạch viêm phản ứng mềm di động; do đó hướng xử trí chuẩn là hẹn tái khám sau 1 đến 2 tuần nữa và sinh thiết ngay nếu loét không lành hoàn toàn. Loại trừ A, B và C: Tế bào học chải không thay thế được sinh thiết mô học khi cần loại trừ ung thư; sinh thiết ngay khi loét chấn thương đang lành rất tốt là can thiệp quá mức; hẹn tái khám sau 3 tháng quá muộn và có nguy cơ bỏ sót ung thư nếu tổn thương không lành hẳn.",
+        "sourceText": "Bài giảng Đại cương ung thư miệng hàm mặt của PGS.TS.BS Trần Ngọc Quảng Phi và Ung thư xoang miệng của TS.BS Phan Văn Toàn về nguyên tắc theo dõi vết loét 2 tuần sau loại bỏ kích thích; đối chiếu Chương 9 và Chương 11 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
+            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q22",
+        "num": 22,
+        "isSample": true,
+        "tag": "CLO 2 — Ung thư miệng – hàm mặt — Câu gốc 22 bộ 25 câu",
+        "question": "Bệnh nhân nam 61 tuổi có vết loét 3 cm bờ lưỡi phải phía sau, bờ gồ cao, nền cứng, thâm nhiễm cứng rộng chưa vượt đường giữa, sinh thiết carcinoma tế bào gai. Khi thè lưỡi, lưỡi lệch sang phải, nửa lưỡi phải teo nhẹ và có rung giật bó cơ; cảm giác xúc giác và vị giác hai phần ba trước lưỡi bình thường đều hai bên; không tê môi dưới cằm; há miệng tối đa 41 mm, hàm dưới không lệch; xương hàm dưới bình thường. Nhận định nào về mức độ lan của u phù hợp nhất?",
+        "options": [
+          "U đã tổn thương thần kinh lưỡi phải; đau lan lên tai cùng bên và nói ngọng đều là biểu hiện của tổn thương thần kinh này.",
+          "U đã lan ra sau vào các cơ nhai bên phải; lưỡi lệch và nói ngọng là do hàm dưới vận động hạn chế, đau tai là do co thắt cơ nhai.",
+          "U đã lan sâu trong lưỡi và tổn thương thần kinh hạ thiệt phải; chưa có dấu hiệu tổn thương thần kinh lưỡi.",
+          "U còn khu trú ở bề mặt bờ lưỡi; lưỡi lệch và nói ngọng là do bệnh nhân tránh đau khi cử động, đau tai là đau phản xạ."
+        ],
+        "answer": 2,
+        "explanation": "Cơ sở chọn đáp án C: Tam chứng liệt vận động ngoại biên dây thần kinh hạ thiệt XII bên phải gồm thè lưỡi lệch về bên tổn thương là bên phải, teo cơ nửa lưỡi phải và rung giật bó cơ chứng tỏ khối u đã xâm lấn sâu vào cơ nội tại lưỡi và tổn thương dây thần kinh hạ thiệt phải. Trong khi đó cảm giác xúc giác và vị giác hai phần ba trước lưỡi hoàn toàn bình thường chứng tỏ dây thần kinh lưỡi chưa bị tổn thương. Loại trừ A, B và D: Thần kinh lưỡi chi phối cảm giác chung hai phần ba trước lưỡi chứ không gây teo cơ và rung giật bó cơ; há miệng tối đa 41 mm là bình thường nên loại trừ xâm lấn cơ nhai; teo cơ và rung giật bó cơ là dấu hiệu tổn thương thực thể dây vận động chứ không phải cử động tránh đau.",
+        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn, mục Ung thư lưỡi và triệu chứng xâm lấn dây thần kinh hạ thiệt XII; đối chiếu Chương 11 mục 11.4.2 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
+            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q23",
+        "num": 23,
+        "isSample": true,
+        "tag": "CLO 2 — Hoại tử xương hàm — Câu gốc 23 bộ 25 câu",
+        "question": "Bệnh nhân đang được theo dõi hoại tử xương hàm liên quan đến thuốc MRONJ có biểu hiện đau tăng, sưng và chảy dịch vùng hàm dưới. Dấu hiệu nào gợi ý rõ nhất bệnh đã tiến triển sang giai đoạn 3?",
+        "options": [
+          "Vùng xương lộ không kèm viêm.",
+          "Đường rò ngoài mặt thông với vùng xương bệnh lý.",
+          "Đau âm ỉ vùng xương ổ chưa lộ xương.",
+          "Viêm đỏ khu trú quanh xương lộ trong miệng."
+        ],
+        "answer": 1,
+        "explanation": "Cơ sở chọn đáp án B: Theo bảng phân giai đoạn MRONJ của AAOMS năm 2022, giai đoạn 3 xác định khi có xương lộ hoặc đường rò chạm xương kèm triệu chứng nhiễm trùng cùng ít nhất một dấu hiệu biến chứng nặng như lan vượt ngoài xương ổ răng, tiêu đến bờ dưới xương hàm hay sàn xoang, gãy xương bệnh lý, rò da ngoài mặt, thông miệng xoang hoặc thông miệng mũi. Loại trừ A, C và D: Vùng xương lộ không viêm thuộc giai đoạn 1; đau âm ỉ chưa lộ xương thuộc giai đoạn 0; viêm đỏ khu trú quanh xương lộ trong miệng thuộc giai đoạn 2.",
+        "sourceText": "Tài liệu Hoai tu xuong ham FULLTEXT và Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 4, bảng phân giai đoạn MRONJ theo AAOMS 2022; đối chiếu Chương 3 mục 3.3.3 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 3: Hoai_tu_xuong_ham_FULLTEXT.pdf",
+            "url": "https://drive.google.com/file/d/1fHEkeJv533PqoZQ_eW0rmZxfFfG8RX3g/view"
+          },
+          {
+            "label": "Đề cương ôn tập BS Phúc.pdf",
+            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ]
+      },
+      {
+        "id": "bhm3_25_q24",
+        "num": 24,
+        "isSample": true,
+        "tag": "CLO 1 — Bất cân xứng hàm dưới — Câu gốc 24 bộ 25 câu",
+        "question": "Một bệnh nhân nam 19 tuổi đến khám vì mặt mất cân xứng phát hiện khoảng 1 năm, đường giữa răng dưới lệch phải 1,5 mm, cắn chéo răng sau bên phải. Phim toàn cảnh cho thấy cành lên và lồi cầu bên phải ngắn hơn bên trái; phim cắt lớp khớp thái dương hàm cho thấy chỏm lồi cầu phải lệch khỏi trục tăng trưởng bình thường và có đường gãy cũ. Cành lên bên phải ngắn hơn được giải thích là do nguyên nhân nào?",
+        "options": [
+          "Lồi cầu trái tăng trưởng quá mức, làm cành lên bên trái dài hơn bên phải.",
+          "Chấn thương cũ làm chỏm lồi cầu phải lệch trục, giảm tăng trưởng cành lên bên phải.",
+          "Teo nửa mặt tiến triển bên phải làm giảm kích thước cành lên bên phải.",
+          "Cắn chéo răng sau bên phải làm hàm dưới trượt chức năng sang phải."
+        ],
+        "answer": 1,
+        "explanation": "Cơ sở chọn đáp án B: Phim cắt lớp khớp thái dương hàm chứng minh trực tiếp hình ảnh đường gãy cũ và chỏm lồi cầu phải di lệch khỏi trục tăng trưởng bình thường. Chấn thương gãy lồi cầu thời thơ ấu hoặc thiếu niên dù bệnh nhân không nhớ rõ là nguyên nhân hàng đầu gây giảm hoạt lồi cầu mắc phải, làm suy giảm chiều cao cành lên cùng bên và kéo lệch đường giữa hàm dưới về bên tổn thương là bên phải. Loại trừ A, C và D: Không có tăng trưởng quá mức lồi cầu trái vì bằng chứng tổn thương thực thể nằm ở lồi cầu phải; không có biểu hiện teo mô mềm và xương kiểu hội chứng Parry-Romberg; trượt chức năng đơn thuần không tạo hình ảnh đường gãy cũ và ngắn cành lên thật sự trên phim.",
+        "sourceText": "Tài liệu 3. Bất cân xứng hàm dưới của PGS.TS.BS Trần Ngọc Quảng Phi, mục Giảm hoạt lồi cầu do chấn thương gãy lồi cầu cũ; đối chiếu Chương 8 mục 8.4 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 8: 3. Bất cân xứng hàm dưới.pdf",
+            "url": "https://drive.google.com/file/d/1GTOtjReYMuwh8108TwrstXlNqMTToB-U/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-01.jpg"
+        ]
+      },
+      {
+        "id": "bhm3_25_q25",
+        "num": 25,
+        "isSample": true,
+        "tag": "CLO 4 — Yếu tố nguy cơ ung thư — Câu gốc 25 bộ 25 câu",
+        "question": "Bệnh nhân nam 58 tuổi rát miệng khi ăn cay và há miệng hạn chế tiến triển từ 30 mm xuống 24 mm trong 1 năm. Bệnh nhân đã bỏ thuốc lá sợi trong miếng trầu 1 năm trước nhưng vẫn nhai 5 đến 6 miếng mỗi ngày gồm lá trầu, cau và vôi, ngậm 30 phút mỗi miếng. Khám sờ thấy các dải xơ cứng chạy dọc niêm mạc má hai bên, sinh thiết mô liên kết dưới biểu mô xơ hóa không loạn sản. Nội dung tư vấn phù hợp nhất để hạn chế bệnh tiến triển là gì?",
+        "options": [
+          "Rút ngắn thời gian ngậm và đổi bên sau mỗi miếng, vì xơ hóa chủ yếu ở vùng niêm mạc tiếp xúc kéo dài với miếng trầu.",
+          "Ngưng hẳn cau, vì chất trong cau gây lắng đọng collagen ở niêm mạc; tập há miệng và khám niêm mạc định kỳ.",
+          "Tiếp tục tránh thuốc lá và khám định kỳ, vì thuốc lá là yếu tố chính gây xơ hóa; xơ hóa còn tăng một thời gian rồi tự ổn định.",
+          "Bỏ vôi trong miếng trầu, vì môi trường kiềm là yếu tố chính gây xơ hóa; có thể dùng lá trầu và cau với số lượng ít hơn."
+        ],
+        "answer": 1,
+        "explanation": "Cơ sở chọn đáp án B: Tác nhân sinh bệnh cốt lõi gây xơ hóa dưới niêm mạc miệng là các alkaloid trong hạt cau, chủ yếu là arecoline, kích thích nguyên bào sợi tăng sinh tổng hợp và giảm giáng hóa collagen dẫn đến xơ cứng tiến triển và khít hàm nặng dần dù bệnh nhân đã bỏ thuốc lá. Do đó bắt buộc ngưng hoàn toàn việc nhai cau kết hợp tập vật lý trị liệu há miệng và theo dõi định kỳ phòng chuyển dạng ác tính. Loại trừ A, C và D: Rút ngắn thời gian ngậm hay chỉ bỏ vôi mà vẫn tiếp tục nhai hạt cau không ngăn được quá trình lắng đọng collagen và nguy cơ ung thư hóa; thuốc lá không phải nguyên nhân chính gây xơ hóa dưới niêm mạc miệng và bệnh không tự ổn định nếu tiếp tục nhai cau.",
+        "sourceText": "Tài liệu DEOP3 C11 BS Ân, Phòng chống ung thư miệng của ThS.BS Nguyễn Hữu Ân và IARC Handbook tập 19; đối chiếu Chương 10 mục 10.2.4 và Chương 14 mục 14.2.1 trong Đề cương ôn tập.",
+        "citations": [
+          {
+            "label": "Chương 10: DEOP3_C11_BS Ân.pdf",
+            "url": "https://drive.google.com/file/d/1P8ERp4aWMVW9xGpLG5BtK8x9c8TS9zLT/view"
+          },
+          {
+            "label": "Chương 10: Sang thương tiền ung thư niêm mạc miệng.pdf",
+            "url": "https://drive.google.com/file/d/1BsmMjBeqIfND5Cj-XvvJo9pbLRSqQCr0/view"
+          },
+          {
+            "label": "Chương 14: Phòng chống ung thư miệng.pdf",
+            "url": "https://drive.google.com/file/d/1J2YBySfynWY5WE8TfUlE6GLtE8XIO0jq/view"
+          },
+          {
+            "label": "Chương 14: IARC Handbook 19 (Handbook19-book-final.pdf)",
+            "url": "https://drive.google.com/file/d/1HYS69uhM-nwCy5sB6JnJIQQaaB3xNQjy/view"
+          },
+          {
+            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
+            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
+          }
+        ],
+        "images": [
+          "assets/bhm3/cau-78.jpg"
+        ]
+      }
+    ]
+  },
+  {
     "id": "bhm3-80-clo",
     "title": "Bệnh học miệng – hàm mặt 3 — Bộ đề ôn thi 80 câu chuẩn CLO",
     "subject": "261_71DEOP40033_01 • Khoa Răng Hàm Mặt",
@@ -2327,761 +3082,6 @@ window.VLU_QUIZZES = [
             "label": "Chương 14: Phòng chống ung thư miệng.pdf",
             "url": "https://drive.google.com/file/d/1J2YBySfynWY5WE8TfUlE6GLtE8XIO0jq/view"
           }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "bhm3-25-mau",
-    "title": "Bệnh học miệng – hàm mặt 3 — Đề mẫu 25 câu gốc",
-    "subject": "261_71DEOP40033_01 • Khoa Răng Hàm Mặt",
-    "description": "Bộ 25 câu trắc nghiệm trích nguyên bản từ đề mẫu gốc (sắp xếp theo đúng thứ tự câu 1–25), có kèm hình ảnh lâm sàng/X-quang, lời giải chi tiết và link tài liệu Google Drive.",
-    "driveFolderUrl": "https://drive.google.com/drive/folders/1m-qSeIRHNEJXyp4jSVzeN5A-xOc15Sxb",
-    "sourcePdfUrl": "https://drive.google.com/file/d/1G2sHRp67FZCJTGRnngwRVEBNVcePwm93/view",
-    "questions": [
-      {
-        "id": "bhm3_25_q1",
-        "num": 1,
-        "isSample": true,
-        "tag": "CLO 1 — Hoại tử xương hàm — Câu gốc 1 bộ 25 câu",
-        "question": "Một bệnh nhân chuẩn bị điều trị ung thư đầu mặt bằng xạ trị tại vùng hàm dưới. Chế độ xạ trị nào sau đây có nguy cơ dẫn tới hoại tử xương hàm cao nhất?",
-        "options": [
-          "Xạ trị trong với liều 72-80 Gy.",
-          "Xạ trị ngoài với liều 72-80 Gy.",
-          "Xạ trị trong, ngắt đoạn với liều 72-80 Gy.",
-          "Xạ trị ngoài, ngắt đoạn với liều 72-80 Gy."
-        ],
-        "answer": 0,
-        "explanation": "Cơ sở chọn đáp án A: Ở cùng mức tổng liều cao 72 đến 80 Gy, xạ trị trong hay xạ trị áp sát đặt nguồn phóng xạ trực tiếp sát màng xương hàm dưới nên tạo mật độ liều cục bộ cao nhất tại vỏ xương; đồng thời chế độ không ngắt đoạn không chia nhỏ phân liều nên làm giảm khả năng sửa chữa tổn thương dưới ngưỡng chết tế bào của mô xương lành. Loại trừ B, C và D: Xạ trị chia liều ngắt đoạn hay siêu phân liều ở mức 72 đến 80 Gy có tỷ lệ hoại tử xương hàm thấp hơn nhờ chia tổng liều thành nhiều phân liều nhỏ trong ngày; xạ trị ngoài chiếu từ xa cũng phân bố liều ít tập trung cục bộ sát bề mặt xương hàm dưới hơn xạ trị trong.",
-        "sourceText": "Bài giảng Hoại tử xương hàm của PGS.TS.BS Trần Ngọc Quảng Phi, trang 9 — nêu rõ hoại tử xương hàm hiếm gặp dưới 60 Gy, thường gặp hơn khi dùng xạ trị áp sát brachytherapy và giảm đi khi dùng xạ trị siêu phân liều hyperfractionated 72 đến 80 Gy; đối chiếu Chương 3 mục 3.2.1 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 3: Hoại tử xương hàm.pdf",
-            "url": "https://drive.google.com/file/d/16riSzOW1KBE8tffLR3YPx63rks_U9Fpp/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q2",
-        "num": 2,
-        "isSample": true,
-        "tag": "CLO 2 — Ung thư miệng – hàm mặt — Câu gốc 2 bộ 25 câu",
-        "question": "Bệnh nhân nam 63 tuổi há miệng hạn chế tăng dần 3 tháng còn 22 mm, rát nhẹ sau hàm dưới trái khi ăn cay, đã uống 2 đợt kháng sinh không cải thiện, đau tai trái và trước tai khi nhai, đeo máng nhai 3 tuần nặng hơn. Hút thuốc lá và uống rượu trên 30 năm, chưa từng nhai trầu. Răng 38 mọc kẹt, nướu trùm không sưng mủ; niêm mạc sau răng 38 đỏ, vết nứt 6 mm phủ giả mạc, sờ chắc hơn bên phải, ấn đau; niêm mạc má hai bên mềm hồng; hạch góc hàm trái 1,2 cm chắc di động; phim toàn cảnh lồi cầu và quanh thân răng 38 bình thường; bạch cầu 7,6 G/L.",
-        "options": [
-          "Viêm quanh thân răng 38 lan đến khoang cơ nhai; răng mọc kẹt còn tồn tại nên viêm tái phát sau mỗi đợt kháng sinh.",
-          "Xơ hóa dưới niêm mạc miệng; há miệng giảm dần trong nhiều tháng, kèm rát khi ăn cay ở người hút thuốc lá.",
-          "Ung thư tam giác hậu hàm xâm lấn cơ chân bướm trong; tổn thương ở niêm mạc nhỏ nhưng u lan chủ yếu xuống sâu.",
-          "Trật đĩa khớp thái dương hàm trái không hồi phục; bệnh nhân đau trước tai khi nhai và há miệng giảm dần."
-        ],
-        "answer": 2,
-        "explanation": "Cơ sở chọn đáp án C: Bệnh nhân nam lớn tuổi có yếu tố nguy cơ kinh điển là hút thuốc và uống rượu trên 30 năm, xuất hiện vết nứt nền chắc vùng tam giác hậu hàm sau răng 38 kèm khít hàm tiến triển nặng 22 mm do xâm lấn cơ chân bướm trong, đau phản xạ lên tai trái trong khi ống tai và màng nhĩ bình thường, kèm hạch góc hàm trái chắc 1,2 cm. Loại trừ A, B và D: Không phải viêm quanh thân răng vì bệnh nhân không sốt, không sưng mủ, bạch cầu 7,6 G/L bình thường, không tiêu xương quanh răng 38 và không đáp ứng 2 đợt kháng sinh; không phải xơ hóa dưới niêm mạc vì chưa từng nhai trầu và niêm mạc má hai bên mềm hồng; không phải rối loạn khớp thái dương hàm vì hai lồi cầu bình thường, khớp không kêu, sờ khớp không đau và đeo máng nhai không đỡ.",
-        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn, phần Ung thư tam giác hậu hàm và triệu chứng chỉ điểm hướng xâm lấn; đối chiếu Chương 11 mục 11.3.1 và 11.4.6 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
-            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q3",
-        "num": 3,
-        "isSample": true,
-        "tag": "CLO 4 — Tiên lượng kết quả điều trị ung thư — Câu gốc 3 bộ 25 câu",
-        "question": "Bệnh nhân nam 60 tuổi hút thuốc lá 30 năm, có vết loét 1,5 cm ở bờ lưỡi phải nền cứng, sinh thiết carcinoma tế bào gai biệt hóa vừa. CT đầu cổ ghi nhận u lưỡi 1,5 cm không lan xương, một hạch cổ phải 6,5 cm không bao quanh động mạch cảnh, chọc hút hạch có tế bào carcinoma, không có hạch cổ trái; CT ngực bụng không có di căn xa.",
-        "options": [
-          "Tiên lượng xấu dù u nguyên phát nhỏ; hạch cổ này là N3, xếp giai đoạn IVB và làm tăng nguy cơ di căn xa về sau.",
-          "Tiên lượng trung bình vì chỉ có một hạch cổ cùng bên là N1, giai đoạn III; số lượng hạch quan trọng hơn kích thước hạch.",
-          "Tiên lượng rất xấu vì hạch cổ lớn như vậy được xem là di căn xa, giai đoạn IVC; điều trị chủ yếu là chăm sóc giảm nhẹ.",
-          "Tiên lượng tốt vì u không quá 2 cm và chưa lan đến xương; hạch cổ ảnh hưởng đến cách mổ nhiều hơn là đến giai đoạn."
-        ],
-        "answer": 0,
-        "explanation": "Cơ sở chọn đáp án A: Một hạch cổ cùng bên có đường kính lớn nhất 6,5 cm, tức lớn hơn 6 cm, được xếp mức N3a theo hệ thống TNM của AJCC ấn bản 8. Dù khối u nguyên phát chỉ 1,5 cm nhưng bất kỳ T nào kèm N3 và M0 đều xếp giai đoạn IVB, mang tiên lượng xấu và nguy cơ di căn xa về sau cao. Loại trừ B, C và D: Hạch 6,5 cm vượt xa ngưỡng N1 là nhỏ hơn hoặc bằng 3 cm; hạch cổ vùng vẫn thuộc nhóm N chứ không phải di căn xa M1 nên không xếp giai đoạn IVC; tình trạng di căn hạch cổ là yếu tố quyết định mạnh nhất đến giai đoạn và tiên lượng sống còn của ung thư xoang miệng.",
-        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn và hệ thống xếp giai đoạn AJCC ấn bản 8; đối chiếu Chương 11 mục 11.7.1 và 11.8.2 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
-            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q4",
-        "num": 4,
-        "isSample": true,
-        "tag": "CLO 2 — U nang lành tính tuyến nước bọt — Câu gốc 4 bộ 25 câu",
-        "question": "Bệnh nhân nữ 21 tuổi được chẩn đoán nang nhầy do thoát nhầy tại niêm mạc môi dưới, tổn thương xuất hiện khoảng 3 tháng chưa điều trị. Đặc điểm lâm sàng nào sau đây phù hợp nhất với diễn tiến tự nhiên của tổn thương này?",
-        "options": [
-          "Khối mềm, kích thước thay đổi, có thể tự vỡ và tái phát sau một thời gian.",
-          "Khối mềm, kích thước tăng dần, dễ chảy máu khi tiếp xúc và ít khi tự xẹp.",
-          "Khối chắc, kích thước tăng chậm, bề mặt nhẵn và ít thay đổi theo thời gian.",
-          "Khối mềm, kích thước tăng khi cúi đầu, giảm khi ấn và căng trở lại khi bỏ tay."
-        ],
-        "answer": 0,
-        "explanation": "Cơ sở chọn đáp án A: Nang nhầy do thoát nhầy hay gặp ở niêm mạc môi dưới người trẻ do chấn thương cắn môi làm đứt ống tuyến nước bọt phụ; dịch nhầy thoát ra mô liên kết tạo khối mềm, ánh xanh, kích thước dao động theo chu kỳ tự vỡ rồi xẹp xuống và đầy trở lại nhiều lần. Loại trừ B, C và D: Phương án B mô tả tổn thương tăng sinh mạch như u hạt sinh mủ; phương án C mô tả u xơ kích thích môi; phương án D mô tả dị dạng tĩnh mạch có dấu hiệu làm đầy lại theo tư thế và ép xẹp.",
-        "sourceText": "Tài liệu Nang tuyến nước bọt và U tuyến nước bọt thể nang cùng Đề cương ôn tập của ThS.BS Lâm Vình Phúc, trang 1; đối chiếu Chương 4 mục 4.3.1 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 4: Nang tuyến nước bọt & U tuyến thể nang.pdf",
-            "url": "https://drive.google.com/file/d/1gc-bgOANxrk8Q29ODcTLAQ2NkQtSR67m/view"
-          },
-          {
-            "label": "Đề cương ôn tập BS Phúc.pdf",
-            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q5",
-        "num": 5,
-        "isSample": true,
-        "tag": "CLO 3 — Sang thương tiền ung thư niêm mạc miệng — Câu gốc 5 bộ 25 câu",
-        "question": "Một bệnh nhân nam 50 tuổi đến khám và được chẩn đoán lâm sàng là bạch sản dạng phẳng đồng nhất tại vùng niêm mạc má bên trái. Bệnh nhân có tiền sử hút thuốc 10 gói-năm trong 20 năm đã ngưng 1 năm và từng điều trị ung thư tuyến giáp. Hướng tiếp cận hợp lý cho bệnh nhân này là gì?",
-        "options": [
-          "Chụp MRI.",
-          "Sinh thiết dưới sự hướng dẫn từ nhuộm toluidine.",
-          "Theo dõi và tái khám sau 6 tháng.",
-          "Phẫu thuật lấy toàn bộ sang thương làm giải phẫu bệnh."
-        ],
-        "answer": 1,
-        "explanation": "Cơ sở chọn đáp án B: Bạch sản là rối loạn có tiềm năng ác tính ở khoang miệng, mọi tổn thương bạch sản tồn tại kéo dài ở bệnh nhân có yếu tố nguy cơ hút thuốc lá và tiền sử ung thư đều cần sinh thiết mô bệnh học để đánh giá mức độ loạn sản biểu mô; nhuộm mô sống xanh toluidine giúp định vị chính xác vùng bắt màu có mật độ axit nucleic cao nhất để lấy mẫu sinh thiết đại diện. Loại trừ A, C và D: Chụp MRI không có giá trị đánh giá loạn sản biểu mô niêm mạc phẳng; chỉ theo dõi 6 tháng mà chưa sinh thiết sẽ bỏ sót loạn sản hoặc ung thư tại chỗ; phẫu thuật cắt toàn bộ ngay khi chưa có kết quả mô bệnh học chưa cần thiết đối với bạch sản đồng nhất diện rộng.",
-        "sourceText": "Tài liệu DEOP3 C11 BS Ân và Sang thương tiền ung thư niêm mạc miệng của ThS.BS Nguyễn Hữu Ân, mục Chẩn đoán và hỗ trợ định vị vùng sinh thiết bằng nhuộm mô sống toluidine; đối chiếu Chương 10 mục 10.3 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 10: DEOP3_C11_BS Ân.pdf",
-            "url": "https://drive.google.com/file/d/1P8ERp4aWMVW9xGpLG5BtK8x9c8TS9zLT/view"
-          },
-          {
-            "label": "Chương 10: Sang thương tiền ung thư niêm mạc miệng.pdf",
-            "url": "https://drive.google.com/file/d/1BsmMjBeqIfND5Cj-XvvJo9pbLRSqQCr0/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q6",
-        "num": 6,
-        "isSample": true,
-        "tag": "CLO 4 — Phương pháp phòng chống và chăm sóc — Câu gốc 6 bộ 25 câu",
-        "question": "Một bệnh nhân đến thăm khám răng miệng lần đầu tại phòng nha, có tiền sử hút thuốc 20 gói-năm trong 20 năm, nhiều vết dính trên răng và viêm nha chu độ 2. Cần làm gì đầu tiên để giúp bệnh nhân này bỏ thuốc lá?",
-        "options": [
-          "Tư vấn cho bệnh nhân về lợi ích của việc bỏ thuốc lá.",
-          "Đánh giá xem bệnh nhân có sẵn sàng bỏ thuốc hay không.",
-          "Xác định tình trạng hút thuốc của bệnh nhân, gồm số lượng và cách sử dụng.",
-          "Tư vấn các phương pháp và lập kế hoạch bỏ thuốc lá."
-        ],
-        "answer": 2,
-        "explanation": "Cơ sở chọn đáp án C: Theo quy trình can thiệp cai thuốc lá chuẩn 5A của Tổ chức Y tế Thế giới và IARC áp dụng tại phòng khám nha khoa gồm Ask — Advise — Assess — Assist — Arrange, bước đầu tiên bắt buộc là Ask, tức hỏi và xác định cụ thể tình trạng hút thuốc hiện tại của bệnh nhân về số điếu mỗi ngày, loại thuốc, cách sử dụng và mức độ lệ thuộc trước khi chuyển sang bước khuyên bỏ thuốc. Thứ tự các phương án còn lại: Phương án A là bước 2 Advise khuyên bỏ thuốc; phương án B là bước 3 Assess đánh giá mức độ sẵn sàng; phương án D là bước 4 Assist hỗ trợ lập kế hoạch cai thuốc.",
-        "sourceText": "Tài liệu Phòng chống ung thư miệng của ThS.BS Nguyễn Hữu Ân và IARC Handbooks of Cancer Prevention tập 19 Oral Cancer Prevention; đối chiếu Chương 14 mục 14.2.3 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 14: Phòng chống ung thư miệng.pdf",
-            "url": "https://drive.google.com/file/d/1J2YBySfynWY5WE8TfUlE6GLtE8XIO0jq/view"
-          },
-          {
-            "label": "Chương 14: IARC Handbook 19 (Handbook19-book-final.pdf)",
-            "url": "https://drive.google.com/file/d/1HYS69uhM-nwCy5sB6JnJIQQaaB3xNQjy/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q7",
-        "num": 7,
-        "isSample": true,
-        "tag": "CLO 2 — Bất cân xứng hàm dưới — Câu gốc 7 bộ 25 câu",
-        "question": "Một bệnh nhân nam 35 tuổi đến khám vì há miệng hạn chế bắt đầu cách đây 10 năm và tiến triển tăng dần nhưng vẫn sinh hoạt bình thường. Khám há miệng hạn chế 28 mm, dấu tận cứng, đau khi sờ cực ngoài đầu lồi cầu trái. Phim toàn cảnh cho thấy hai mỏm vẹt dài và phì đại vươn cao lên trên cung gò má.",
-        "options": [
-          "Phì đại mỏm vẹt.",
-          "Ung thư miệng.",
-          "Rối loạn cơ nhai.",
-          "Rối loạn nội khớp khớp trái."
-        ],
-        "answer": 0,
-        "explanation": "Cơ sở chọn đáp án A: Phì đại mỏm vẹt là bất thường phát triển xương hàm dưới gây hạn chế há miệng tiến triển chậm, âm thầm trong nhiều năm với dấu tận cứng do mỏm vẹt quá dài chạm cơ học vào mặt sau xương gò má khi há miệng; phim toàn cảnh xác nhận rõ hình ảnh mỏm vẹt dài bất thường vươn cao vượt mức cung gò má. Loại trừ B, C và D: Ung thư miệng không diễn tiến âm thầm 10 năm với sinh hoạt bình thường; rối loạn cơ nhai tạo dấu tận mềm đàn hồi chứ không phải dấu tận cứng cơ học; rối loạn nội khớp có dấu hiệu tiếng kêu hoặc kẹt đĩa khớp cấp chứ không tạo hình ảnh mỏm vẹt phì đại trên phim toàn cảnh.",
-        "sourceText": "Tài liệu 3. Bất cân xứng hàm dưới của PGS.TS.BS Trần Ngọc Quảng Phi và giáo trình Mandibular Growth Anomalies của Obwegeser năm 2010; đối chiếu Chương 8 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 8: 3. Bất cân xứng hàm dưới.pdf",
-            "url": "https://drive.google.com/file/d/1GTOtjReYMuwh8108TwrstXlNqMTToB-U/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-13.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q8",
-        "num": 8,
-        "isSample": true,
-        "tag": "CLO 3 — U nang lành tính tuyến nước bọt — Câu gốc 8 bộ 25 câu",
-        "question": "Bệnh nhân nữ 43 tuổi có khối ở khẩu cái 2 năm lớn chậm không đau, uống kháng sinh 7 ngày không nhỏ lại. Khối 2 cm lệch một bên đường giữa khẩu cái, mật độ chắc, không phập phều, ít di động, niêm mạc phủ không loét, các răng kế cận sống, không hạch cổ. Phim quanh chóp không thấu quang chóp; CT cho thấy khối mô mềm dưới niêm mạc giới hạn rõ, xương khẩu cái kế cận lõm nhẹ không bị phá hủy. Bước tiếp theo phù hợp nhất là gì?",
-        "options": [
-          "Sinh thiết một phần khối qua đường miệng, vì u tuyến nước bọt phụ có tỉ lệ ác tính cao và phạm vi cắt phụ thuộc mô học.",
-          "Theo dõi bằng CT sau 6 tháng, vì khối lớn chậm, không đau, không loét và chưa phá hủy xương khẩu cái bên dưới.",
-          "Chọc hút kim nhỏ thay cho sinh thiết, vì sinh thiết u tuyến nước bọt có nguy cơ phá vỡ vỏ bao và gieo rắc tế bào u.",
-          "Cắt trọn khối sát bờ u rồi gửi mô bệnh học, vì lâm sàng và CT đều gợi ý u lành và khối đủ nhỏ để lấy hết một lần."
-        ],
-        "answer": 0,
-        "explanation": "Cơ sở chọn đáp án A: Khối chắc lệch một bên đường giữa khẩu cái tồn tại 2 năm với các răng kế cận tủy sống là biểu hiện kinh điển của u tuyến nước bọt phụ khẩu cái, nơi tỷ lệ ác tính cao từ 50% đến 80% và cả u ác độ thấp vẫn có thể lớn chậm không đau không loét. Khác với tuyến mang tai và tuyến dưới hàm, u tuyến nước bọt phụ khẩu cái được chỉ định sinh thiết rạch một phần sâu qua niêm mạc phủ ngay trung tâm khối để chẩn đoán mô bệnh học xác định phạm vi phẫu thuật cắt rộng hay bóc dưới màng xương. Loại trừ B, C và D: Không được chỉ theo dõi khối u tuyến nước bọt phụ chưa có mô học; nguyên tắc chống chỉ định sinh thiết mở áp dụng cho tuyến nước bọt chính chứ không cấm sinh thiết rạch tại khẩu cái vì đường rạch khẩu cái sẽ được cắt trọn cùng khối u trong thì mổ chính; không cắt trọn sát bờ u vì nếu là u ác sẽ gây diện cắt dương tính và nếu là u tuyến đa dạng sẽ dễ tái phát do rách giả vỏ.",
-        "sourceText": "Bài giảng Ung thư tuyến nước bọt ngày 24 tháng 12 năm 2026 của TS.BS Phan Văn Toàn và bài giảng U lành tuyến nước bọt; đối chiếu Chương 5 mục 5.4 và Chương 6 mục 6.4.3 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 5: U TUYEN NUOC BOT.pdf",
-            "url": "https://drive.google.com/file/d/1lcznvuRZQgsLEbeVxDwxW73M_E3wlZwA/view"
-          },
-          {
-            "label": "Chương 5: U lành tuyến nước bọt (Slide 2).pdf",
-            "url": "https://drive.google.com/file/d/1KzofVbFbRpqQDpOboL51r7nc5RwsjjwA/view"
-          },
-          {
-            "label": "Video/Tài liệu: Ung thư tuyến nước bọt.docx",
-            "url": "https://drive.google.com/file/d/1jrLvO4cHWo9boeXqEB37b_p0lRJmuXnj/view"
-          },
-          {
-            "label": "Video: Ung thư tuyến nước bọt (24/12/2026).mp4",
-            "url": "https://drive.google.com/file/d/1TG7TO_EQ0cgF2eIUJeObhftEbxc3cI1l/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-49.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q9",
-        "num": 9,
-        "isSample": true,
-        "tag": "CLO 3 — U nang lành tính xương hàm — Câu gốc 9 bộ 25 câu",
-        "question": "Bệnh nhân nữ 17 tuổi phát hiện tình cờ tổn thương xương hàm dưới trước chỉnh nha, không đau sưng tê môi, 2 năm trước ngã xe đạp xây xát vùng cằm, phim năm 12 tuổi bình thường. Các răng vùng tổn thương không sâu, không lung lay và đáp ứng bình thường với thử nghiệm lạnh. Phim X-quang và CBCT cho thấy tổn thương thấu quang một hốc len giữa các chân răng hình vỏ sò, vỏ xương liên tục, không tiêu và không di lệch chân răng.",
-        "options": [
-          "U nguyên bào men thể đơn nang; sinh thiết trước, sau đó quyết định phạm vi phẫu thuật theo kết quả mô bệnh học.",
-          "Nang chân răng ở giai đoạn còn đáp ứng lạnh; điều trị tủy các răng liên quan rồi theo dõi lành thương trên phim.",
-          "Nang xương đơn độc; mở xương thăm dò để xác định khoang rỗng không có vỏ nang, đồng thời nạo vách xương.",
-          "Nang sừng do răng; bóc trọn nang, mài xương ngoại vi và theo dõi nhiều năm vì tỉ lệ tái phát cao."
-        ],
-        "answer": 2,
-        "explanation": "Cơ sở chọn đáp án C: Bệnh nhân tuổi thiếu niên 10 đến 20 tuổi, có tiền sử chấn thương vùng cằm, phát hiện tình cờ không triệu chứng, toàn bộ răng liên quan còn tủy sống, hình ảnh X-quang đặc trưng là thấu quang một hốc len lỏi hình vỏ sò giữa các chân răng mà không làm tiêu hay di lệch chân răng là bệnh cảnh kinh điển của nang xương đơn độc hay nang xương chấn thương. Xử trí chuẩn là mở cửa sổ xương thăm dò xác định khoang rỗng không biểu mô lót và nạo nhẹ vách xương tạo chảy máu giúp hình thành cục máu đông tái tạo xương mới. Loại trừ A, B và D: Nang chân răng bắt buộc liên quan răng chết tủy; u nguyên bào men đơn nang thường liên quan thân răng ngầm và gây phồng xương hoặc tiêu chân răng; nang sừng do răng ít có tiền sử chấn thương cằm và hình ảnh đặc hiệu len chân răng không phồng ở người 17 tuổi như nang xương đơn độc.",
-        "sourceText": "Tài liệu nang xương hàm PDF của TS.BS Phan Văn Toàn và nang xương hàm của ThS.BS Bùi Khoa Phước, mục Nang xương đơn độc; đối chiếu Chương 1 mục 1.3.5 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 1: Nang xương hàm (TS.BS Phan Văn Toàn)",
-            "url": "https://drive.google.com/file/d/1SmSQ9EgCnZWnwxah4WhdW5ee5sg-qsgJ/view"
-          },
-          {
-            "label": "Chương 1: Nang xương hàm (ThS.BS Bùi Khoa Phước)",
-            "url": "https://drive.google.com/file/d/1668GyNCa7ZuwjmN0s38t9i1SnYJWf2tG/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-55.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q10",
-        "num": 10,
-        "isSample": true,
-        "tag": "CLO 4 — Phương pháp điều trị ung thư — Câu gốc 10 bộ 25 câu",
-        "question": "Bệnh nhân nữ 52 tuổi chẩn đoán carcinoma tế bào gai bờ lưỡi phải biệt hóa tốt, u 1,8 cm, độ sâu xâm lấn DOI 5 mm trên MRI, chưa lan sàn miệng và xương hàm dưới, không có hạch cổ nghi ngờ, CT ngực bình thường, cT1 N0 M0 giai đoạn I, đủ điều kiện phẫu thuật. Phương pháp điều trị phù hợp nhất để tư vấn là gì?",
-        "options": [
-          "Cắt rộng u kèm nạo vét hạch cổ dự phòng; ung thư lưỡi giai đoạn sớm vẫn có thể có hạch di căn ẩn.",
-          "Hóa – xạ trị triệt căn; ung thư lưỡi dễ di căn hạch nên cần điều trị cùng lúc u và cổ, đồng thời bảo tồn được lưỡi.",
-          "Cắt rộng u và theo dõi hạch cổ bằng khám và siêu âm; u giai đoạn I, biệt hóa tốt, khám và MRI đều không thấy hạch.",
-          "Cắt rộng u, sau đó xạ trị vùng cổ; xạ trị thay cho nạo vét hạch để giảm phẫu thuật ở bệnh nhân suy giáp."
-        ],
-        "answer": 0,
-        "explanation": "Cơ sở chọn đáp án A: Ung thư lưỡi di động có hệ bạch huyết phong phú và nguy cơ di căn hạch cổ ẩn cao vượt ngưỡng 20% ngay từ giai đoạn sớm cT1 N0 khi độ sâu xâm lấn DOI đạt từ 4 mm trở lên; ở bệnh nhân này DOI là 5 mm nên chỉ định chuẩn là phẫu thuật cắt rộng khối u bảo đảm diện cắt an toàn kèm nạo vét hạch cổ chọn lọc dự phòng. Loại trừ B, C và D: Phẫu thuật là điều trị nền tảng cho ung thư xoang miệng giai đoạn I thay vì hóa xạ trị triệt căn; chỉ theo dõi hạch cổ khi DOI đã đạt 5 mm làm giảm tỷ lệ sống còn do bỏ sót di căn ẩn theo thử nghiệm D'Cruz trên NEJM và hướng dẫn NCCN; không dùng xạ trị cổ thay thế nạo vét hạch dự phòng ở bệnh nhân đủ điều kiện phẫu thuật và suy giáp ổn định.",
-        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn và hướng dẫn NCCN Guidelines cho ung thư khoang miệng; đối chiếu Chương 11 mục 11.8.1 và 11.9 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
-            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q11",
-        "num": 11,
-        "isSample": true,
-        "tag": "CLO 3 — U nang lành tính tuyến nước bọt — Câu gốc 11 bộ 25 câu",
-        "question": "Bệnh nhân nữ 19 tuổi có khối mềm không đau ở niêm mạc môi dưới 2 tháng, tăng giảm kích thước nhiều lần, hơi xanh, không mất màu khi ấn kính. Mô bệnh học ghi nhận chất nhầy nằm trong mô liên kết, bao quanh bởi mô hạt và nhiều đại thực bào chứa nhầy, không ghi nhận lớp biểu mô lót. Chẩn đoán xác định là gì?",
-        "options": [
-          "Dị dạng tĩnh mạch.",
-          "Nang nhầy do ứ đọng.",
-          "Nang nhầy do thoát nhầy.",
-          "U nang tuyến nước bọt."
-        ],
-        "answer": 2,
-        "explanation": "Cơ sở chọn đáp án C: Tiêu chuẩn mô bệnh học vàng của nang nhầy do thoát nhầy là ổ chất nhầy nằm tự do trong mô liên kết, bao quanh bởi mô hạt viêm và các đại thực bào ăn nhầy tạo thành giả nang, hoàn toàn không có lớp biểu mô lót thành nang. Loại trừ A, B và D: Dị dạng tĩnh mạch ấn kính sẽ mất màu và mô học là khoang mạch máu chứa hồng cầu; nang nhầy do ứ đọng hay nang ống tuyến nước bọt là nang thật có lớp biểu mô lót; u nang tuyến nước bọt có biểu mô tăng sinh dạng nang hoặc nhú.",
-        "sourceText": "Tài liệu Nang tuyến nước bọt và U tuyến nước bọt thể nang cùng Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 1; đối chiếu Chương 4 mục 4.1.2 và 4.3.1 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 4: Nang tuyến nước bọt & U tuyến thể nang.pdf",
-            "url": "https://drive.google.com/file/d/1gc-bgOANxrk8Q29ODcTLAQ2NkQtSR67m/view"
-          },
-          {
-            "label": "Đề cương ôn tập BS Phúc.pdf",
-            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q12",
-        "num": 12,
-        "isSample": true,
-        "tag": "CLO 3 — Bất cân xứng hàm dưới — Câu gốc 12 bộ 25 câu",
-        "question": "Một bệnh nhân đến khám với tình trạng lệch đường giữa và cằm về bên phải, cắn ngược các răng sau bên phải và cắn phủ bình thường các răng sau bên trái. Cần phải khám hay chỉ định cận lâm sàng nào trước để xác định thêm?",
-        "options": [
-          "Chụp phim đo đầu thẳng.",
-          "Chụp phim đo đầu nghiêng.",
-          "Chụp phim toàn cảnh.",
-          "Tìm tương quan trung tâm."
-        ],
-        "answer": 3,
-        "explanation": "Cơ sở chọn đáp án D: Khi bệnh nhân lệch đường giữa và cằm kèm cắn chéo răng sau một bên, bước khám lâm sàng đầu tiên bắt buộc trước khi chụp phim X-quang là hướng dẫn hàm dưới về tương quan trung tâm nhằm phân biệt bất cân xứng giả do trượt chức năng hàm dưới sang bên vì cản trở cắn khớp với bất cân xứng xương thật sự. Loại trừ A, B và C: Các phim đo đầu thẳng, đo đầu nghiêng và phim toàn cảnh là cận lâm sàng chỉ định sau bước khám lâm sàng đánh giá tương quan trung tâm và trượt chức năng; nếu chụp phim ở tư thế lồng múi tối đa khi có trượt chức năng sẽ chẩn đoán nhầm thành lệch xương thật.",
-        "sourceText": "Tài liệu 3. Bất cân xứng hàm dưới và bài giảng YouTube Buổi 7 của PGS.TS.BS Trần Ngọc Quảng Phi, mục Bất cân xứng giả do trượt chức năng; đối chiếu Chương 8 mục 8.2 và 8.3 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 8: 3. Bất cân xứng hàm dưới.pdf",
-            "url": "https://drive.google.com/file/d/1GTOtjReYMuwh8108TwrstXlNqMTToB-U/view"
-          },
-          {
-            "label": "Video: Bất thường phát triển hàm dưới.mp4",
-            "url": "https://drive.google.com/file/d/1W19Pjn0mCAFK4207tcMkTXzVoXjAuV4p/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q13",
-        "num": 13,
-        "isSample": true,
-        "tag": "CLO 2 — Sang thương tiền ung thư niêm mạc miệng — Câu gốc 13 bộ 25 câu",
-        "question": "Một bệnh nhân đến khám răng miệng với tiền sử hút thuốc 60 gói-năm trong 30 năm, không có thói quen ăn trầu và không uống rượu bia. Sang thương tiền ung thư niêm mạc miệng nào có khả năng xuất hiện nhiều nhất?",
-        "options": [
-          "Xơ hóa dưới niêm mạc miệng.",
-          "Hồng sản.",
-          "Bạch sản.",
-          "Lichen phẳng."
-        ],
-        "answer": 2,
-        "explanation": "Cơ sở chọn đáp án C: Bạch sản là rối loạn có tiềm năng ác tính phổ biến nhất trên lâm sàng và có mối liên quan nhân quả trực tiếp mạnh nhất với thói quen hút thuốc lá kéo dài liều cao. Loại trừ A, B và D: Xơ hóa dưới niêm mạc miệng liên quan đặc hiệu với nhai trầu cau mà bệnh nhân này không có; hồng sản tuy có tỷ lệ chuyển dạng ác tính cao nhất nhưng tần suất xuất hiện rất hiếm so với bạch sản; lichen phẳng miệng có cơ chế qua trung gian miễn dịch tế bào T chứ không do hút thuốc lá.",
-        "sourceText": "Tài liệu DEOP3 C11 BS Ân của ThS.BS Nguyễn Hữu Ân và tổng quan dịch tễ Mello năm 2018; đối chiếu Chương 10 mục 10.2.5 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 10: DEOP3_C11_BS Ân.pdf",
-            "url": "https://drive.google.com/file/d/1P8ERp4aWMVW9xGpLG5BtK8x9c8TS9zLT/view"
-          },
-          {
-            "label": "Chương 10: Sang thương tiền ung thư niêm mạc miệng.pdf",
-            "url": "https://drive.google.com/file/d/1BsmMjBeqIfND5Cj-XvvJo9pbLRSqQCr0/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q14",
-        "num": 14,
-        "isSample": true,
-        "tag": "CLO 3 — U nang lành tính xương hàm — Câu gốc 14 bộ 25 câu",
-        "question": "Bệnh nhân nam 34 tuổi tái khám 12 tháng sau điều trị tủy răng 21 và 22 chẩn đoán lâm sàng nang chân răng. Hiện hết đau hẳn, không sưng, không lỗ dò, răng không lung lay, gõ không đau, miếng trám kín, khe nướu 2 đến 3 mm. So sánh phim quanh chóp trước điều trị và sau 12 tháng cho thấy ống tủy trám bít tốt và vùng thấu quang quanh chóp đã thu nhỏ rõ rệt với xương mới đang tái tạo lấp dần từ ngoại vi.",
-        "options": [
-          "Cắt chóp, trám ngược và bóc nang; vùng thấu quang còn thấy sau 12 tháng gợi ý đây là nang thật, khó tự lành.",
-          "Điều trị tủy lại hai răng; vùng thấu quang còn thấy sau 12 tháng gợi ý hệ thống ống tủy vẫn còn nhiễm khuẩn.",
-          "Mở thông giảm áp rồi bóc nang thì hai; tổn thương lớn ở hàm trên có nguy cơ lan đến hốc mũi và răng kế cận.",
-          "Tiếp tục theo dõi, khám và chụp phim lại sau 6 tháng; tổn thương lớn cần thêm thời gian để xương lấp đầy."
-        ],
-        "answer": 3,
-        "explanation": "Cơ sở chọn đáp án D: Bệnh nhân hoàn toàn không còn triệu chứng lâm sàng và trên phim quanh chóp sau 12 tháng vùng thấu quang quanh chóp lớn đã thu hẹp kích thước đáng kể kèm tăng mật độ cản quang tái tạo bè xương. Theo nguyên tắc điều trị bảo tồn tổn thương quanh chóp lớn, quá trình lấp đầy xương hoàn toàn có thể cần 2 đến 4 năm nên hướng xử trí phù hợp nhất là tiếp tục theo dõi và chụp phim đánh giá lại sau 6 tháng. Loại trừ A, B và C: Không có chỉ định phẫu thuật cắt chóp, bóc nang, mở thông giảm áp hay điều trị tủy lại khi răng không triệu chứng, trám bít ống tủy đạt chuẩn và phim chứng minh tổn thương đang lành thương tiến triển rõ.",
-        "sourceText": "Tài liệu nang xương hàm PDF của TS.BS Phan Văn Toàn, mục Nang chân răng và đáp ứng lành thương sau điều trị nội nha; đối chiếu Chương 1 mục 1.2.1 và hướng dẫn Hiệp hội Nội nha Châu Âu ESE.",
-        "citations": [
-          {
-            "label": "Chương 1: Nang xương hàm (TS.BS Phan Văn Toàn)",
-            "url": "https://drive.google.com/file/d/1SmSQ9EgCnZWnwxah4WhdW5ee5sg-qsgJ/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-56.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q15",
-        "num": 15,
-        "isSample": true,
-        "tag": "CLO 3 — Hội chứng bẩm sinh hàm mặt — Câu gốc 15 bộ 25 câu",
-        "question": "Một thai phụ có tiền sử gia đình mắc hội chứng Treacher Collins đến khám thai ở tuần thứ 16. Để thực hiện chẩn đoán xác định trước sinh thai nhi có mắc hội chứng Treacher Collins hay không, phương pháp phối hợp nào sau đây mang lại giá trị cao nhất?",
-        "options": [
-          "Đo thính lực đơn âm và chụp X-quang sọ mặt của người mẹ.",
-          "Siêu âm thai hình thái học kết hợp với xét nghiệm di truyền.",
-          "Chụp CT dựng hình 3D sọ mặt thai nhi kết hợp thử nghiệm đo thính lực.",
-          "Xét nghiệm định lượng lượng nước bọt và mồ hôi của thai nhi."
-        ],
-        "answer": 1,
-        "explanation": "Cơ sở chọn đáp án B: Hội chứng Treacher Collins di truyền trội nhiễm sắc thể thường liên quan đột biến gen TCOF1, POLR1C hoặc POLR1D. Chẩn đoán xác định trước sinh ở tuần thai thứ 16 có giá trị cao nhất là phối hợp siêu âm hình thái học thai nhi phát hiện bất thường cung gò má, hàm dưới nhỏ, khe mi nghiêng xuống và dị dạng tai ngoài cùng xét nghiệm di truyền phân tử tìm đột biến gen qua chọc ối. Loại trừ A, C và D: Đánh giá người mẹ không xác định được tình trạng di truyền của thai nhi; chống chỉ định chụp CT tia xạ cho thai nhi và không thể đo thính lực thai nhi; định lượng nước bọt và mồ hôi không liên quan đến Treacher Collins mà liên quan loạn sản ngoại bì sau sinh.",
-        "sourceText": "Tài liệu Các hội chứng dị tật bẩm sinh hàm mặt bài trình của ThS.BSCK2 Lê Trung Nghĩa, mục Hội chứng Treacher Collins; đối chiếu Chương 7 mục 7.3.2 và 7.3.3 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 7: Các hội chứng dị tật bẩm sinh hàm mặt.pdf",
-            "url": "https://drive.google.com/file/d/1Ith8C5e0uwMoqhvwiY60sdC6EL8Nb5Ic/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q16",
-        "num": 16,
-        "isSample": true,
-        "tag": "CLO 3 — Ung thư miệng – hàm mặt — Câu gốc 16 bộ 25 câu",
-        "question": "Bệnh nhân nam 64 tuổi đau xương kéo dài, mệt mỏi và thiếu máu. Phim toàn cảnh và phim sọ nghiêng cho thấy nhiều ổ tiêu xương tròn ranh giới sắc nét dạng đục lỗ không có viền xơ cứng phân bố lan tỏa ở vòm sọ và xương hàm dưới. Chẩn đoán nào cần được ưu tiên khảo sát?",
-        "options": [
-          "U nguyên bào men đa hốc.",
-          "Đa u tủy xương.",
-          "Di căn xương từ carcinoma tuyến tiền liệt.",
-          "Sarcoma xương nguyên phát hàm dưới."
-        ],
-        "answer": 1,
-        "explanation": "Cơ sở chọn đáp án B: Tam chứng lâm sàng ở người lớn tuổi gồm đau xương kéo dài, mệt mỏi thiếu máu kết hợp hình ảnh kinh điển nhiều ổ tiêu xương tròn dạng đục lỗ không viền xơ cứng đồng thời ở cả vòm sọ và xương hàm là dấu hiệu đặc trưng của đa u tủy xương. Loại trừ A, C và D: U nguyên bào men và sarcoma xương là tổn thương đơn ổ khu trú xương hàm, không tạo nhiều ổ đục lỗ lan tỏa vòm sọ kèm thiếu máu toàn thân; di căn carcinoma tuyến tiền liệt điển hình thường tạo hình ảnh đặc xương cản quang hơn là nhiều ổ đục lỗ tiêu xương thuần túy.",
-        "sourceText": "Tài liệu UNG THƯ XƯƠNG HÀM và Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 5, mục Đa u tủy xương; đối chiếu Chương 12 mục 12.4 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 12: UNG THƯ XƯƠNG HÀM.pdf",
-            "url": "https://drive.google.com/file/d/1N8XSZH7RWj7VZH1h3ZZQBqsZX0tt4Fk6/view"
-          },
-          {
-            "label": "Đề cương ôn tập BS Phúc.pdf",
-            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-61.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q17",
-        "num": 17,
-        "isSample": true,
-        "tag": "CLO 2 — Hội chứng bẩm sinh hàm mặt — Câu gốc 17 bộ 25 câu",
-        "question": "Qua thăm khám lâm sàng một bệnh nhân nữ 5 tuổi ghi nhận tai bên phải dị dạng, không có ống tai ngoài, thiểu sản xương hàm dưới và xương gò má bên phải, trong khi nửa mặt bên trái phát triển hoàn toàn bình thường. Chẩn đoán phù hợp nhất là gì?",
-        "options": [
-          "Hội chứng Treacher Collins.",
-          "Hội chứng Pierre Robin thể đối xứng hai bên.",
-          "Hội chứng loạn sản ngoại bì di truyền.",
-          "Hội chứng cung mang I."
-        ],
-        "answer": 3,
-        "explanation": "Cơ sở chọn đáp án D: Tổn thương khu trú hoàn toàn một bên phải gồm dị dạng tai ngoài, tịt ống tai ngoài, thiểu sản xương hàm dưới và xương gò má cùng bên trong khi bên trái bình thường là biểu hiện kinh điển của hội chứng cung mang I hay thiểu sản nửa mặt. Loại trừ A, B và C: Hội chứng Treacher Collins biểu hiện đối xứng hai bên; chuỗi Pierre Robin đặc trưng bởi hàm dưới nhỏ đối xứng, tụt lưỡi và khe hở vòm miệng hình chữ U; loạn sản ngoại bì di truyền đặc trưng bởi thiếu răng, tóc thưa và giảm tiết mồ hôi chứ không thiểu sản một bên mặt và không tịt ống tai ngoài.",
-        "sourceText": "Tài liệu Các hội chứng dị tật bẩm sinh hàm mặt bài trình của ThS.BSCK2 Lê Trung Nghĩa, mục Hội chứng cung mang I; đối chiếu Chương 7 mục 7.2 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 7: Các hội chứng dị tật bẩm sinh hàm mặt.pdf",
-            "url": "https://drive.google.com/file/d/1Ith8C5e0uwMoqhvwiY60sdC6EL8Nb5Ic/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-19.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q18",
-        "num": 18,
-        "isSample": true,
-        "tag": "CLO 3 — Hoại tử xương hàm — Câu gốc 18 bộ 25 câu",
-        "question": "Bệnh nhân nữ 65 tuổi đang sử dụng denosumab 6 tháng một lần để điều trị loãng xương trong 4 năm qua. Sau nhổ răng 46 xuất hiện lộ xương tại ổ nhổ kéo dài 6 tuần kích thước 5 nhân 7 mm, không đau, niêm mạc xung quanh không viêm và không chảy mủ, không tiền sử xạ trị hoặc di căn xương hàm. Theo tiêu chuẩn chẩn đoán của AAOMS 2022, nhận định nào phù hợp nhất?",
-        "options": [
-          "Chẩn đoán MRONJ giai đoạn 0 do thời gian lộ xương chưa vượt quá 8 tuần và chưa có triệu chứng đau.",
-          "Chẩn đoán MRONJ giai đoạn 1 do có tình trạng lộ xương và chưa có biểu hiện viêm nhiễm.",
-          "Loại trừ MRONJ do bệnh nhân sử dụng denosumab với liều điều trị loãng xương và chưa có biểu hiện nhiễm trùng.",
-          "Nghi ngờ MRONJ nhưng chưa đủ tiêu chuẩn chẩn đoán do thời gian lộ xương chưa vượt quá 8 tuần."
-        ],
-        "answer": 3,
-        "explanation": "Cơ sở chọn đáp án D: Theo tiêu chuẩn chẩn đoán MRONJ của AAOMS năm 2022, bắt buộc thỏa đồng thời cả 3 tiêu chí gồm đang hoặc từng dùng thuốc chống hủy xương, xương lộ hoặc đường rò thăm dò chạm xương kéo dài trên 8 tuần, và không có tiền sử xạ trị hay di căn xương hàm. Ở ca này thời gian lộ xương mới 6 tuần nên chỉ dừng ở mức nghi ngờ và cần theo dõi thêm đến qua mốc 8 tuần để xác lập chẩn đoán. Loại trừ A, B và C: Giai đoạn 0 là thể không có xương lộ; giai đoạn 1 yêu cầu đã đủ tiêu chuẩn chẩn đoán MRONJ tức phải lộ xương trên 8 tuần; liều denosumab điều trị loãng xương tuy có nguy cơ thấp hơn liều ung thư nhưng vẫn có thể gây MRONJ nên không được loại trừ.",
-        "sourceText": "Tài liệu Hoai tu xuong ham FULLTEXT và Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 4, mục Tiêu chuẩn và phân giai đoạn MRONJ theo AAOMS 2022; đối chiếu Chương 3 mục 3.3.1 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 3: Hoai_tu_xuong_ham_FULLTEXT.pdf",
-            "url": "https://drive.google.com/file/d/1fHEkeJv533PqoZQ_eW0rmZxfFfG8RX3g/view"
-          },
-          {
-            "label": "Đề cương ôn tập BS Phúc.pdf",
-            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q19",
-        "num": 19,
-        "isSample": true,
-        "tag": "CLO 3 — U nang lành tính xương hàm — Câu gốc 19 bộ 25 câu",
-        "question": "Bệnh nhân nam 46 tuổi thỉnh thoảng có vị mặn trong miệng, khẩu cái sau răng cửa hơi sưng, có khối phồng 1 cm ở đường giữa ngay sau răng 11 và 21, ấn có ít dịch trong rỉ ra. Các răng 12, 11, 21, 22 không sâu, không đổi màu, không lung lay và đáp ứng bình thường với thử nghiệm lạnh. Phim X-quang cho thấy thấu quang hình trái tim đối xứng đường giữa ngay sau chóp răng 11 và 21; chọc hút dịch trong màu vàng nhạt không mủ.",
-        "options": [
-          "Điều trị tủy răng 11 và 21 trước, sau đó bóc trọn nang, vì phẫu thuật gần chóp răng có thể làm hai răng này hoại tử tủy.",
-          "Theo dõi trên phim mỗi 12 tháng, vì hình ảnh có thể là lỗ ống răng cửa rộng sinh lý và bệnh nhân không đau khi nhai.",
-          "Bóc trọn nang và gửi giải phẫu bệnh, giữ tủy các răng cửa; thử tủy lại khi tái khám vì vùng phẫu thuật nằm gần chóp răng 11 và 21.",
-          "Điều trị tủy răng 11 vì vùng thấu quang nằm sát chóp răng này, sau đó theo dõi lành thương trên phim sau 6 và 12 tháng."
-        ],
-        "answer": 2,
-        "explanation": "Cơ sở chọn đáp án C: Thấu quang hình trái tim đối xứng đường giữa sau răng cửa trên, có triệu chứng sưng phồng khẩu cái 1 cm rỉ dịch vị mặn và toàn bộ răng cửa trên còn tủy sống là bệnh cảnh kinh điển của nang ống mũi khẩu, một nang không do răng. Nguyên tắc điều trị chuẩn là phẫu thuật bóc trọn nang gửi giải phẫu bệnh, bảo tồn tủy sống các răng cửa và theo dõi thử tủy định kỳ sau mổ. Loại trừ A, B và D: Không được điều trị tủy dự phòng trên các răng còn tủy sống vì nang không có nguồn gốc từ tủy răng; không chỉ theo dõi vì tổn thương đã phồng 1 cm và gây triệu chứng rỉ dịch mặn mạn tính, vượt quá ngưỡng lỗ ống răng cửa sinh lý.",
-        "sourceText": "Tài liệu nang xương hàm PDF của TS.BS Phan Văn Toàn và nang xương hàm của ThS.BS Bùi Khoa Phước, mục Nang ống mũi khẩu; đối chiếu Chương 1 mục 1.3.1 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 1: Nang xương hàm (TS.BS Phan Văn Toàn)",
-            "url": "https://drive.google.com/file/d/1SmSQ9EgCnZWnwxah4WhdW5ee5sg-qsgJ/view"
-          },
-          {
-            "label": "Chương 1: Nang xương hàm (ThS.BS Bùi Khoa Phước)",
-            "url": "https://drive.google.com/file/d/1668GyNCa7ZuwjmN0s38t9i1SnYJWf2tG/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-57.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q20",
-        "num": 20,
-        "isSample": true,
-        "tag": "CLO 4 — Phương pháp phòng chống và chăm sóc — Câu gốc 20 bộ 25 câu",
-        "question": "Một bệnh nhân đến khám với tình trạng miệng dơ, nhiều mảng bám, nhai chậm hơn, nuốt khó hơn, ăn kém ngon miệng và niêm mạc môi miệng khô. Tiền sử điều trị ung thư tuyến nước bọt mang tai, hiện đang xạ trị. Bệnh nhân này cần được xử trí như thế nào?",
-        "options": [
-          "Hướng dẫn vệ sinh răng miệng, thông tuyến và sử dụng thuốc tăng tiết nước bọt.",
-          "Hướng dẫn vệ sinh răng miệng, tập vận động hàm và lưỡi.",
-          "Hướng dẫn vệ sinh răng miệng, thông tuyến và tập vận động hàm và lưỡi.",
-          "Hướng dẫn vệ sinh răng miệng, giữ ẩm miệng và sử dụng nước bọt nhân tạo."
-        ],
-        "answer": 3,
-        "explanation": "Cơ sở chọn đáp án D: Bệnh nhân đang trong giai đoạn xạ trị ung thư tuyến mang tai gặp tình trạng vệ sinh răng miệng kém và khô miệng cấp gây ảnh hưởng nhai nuốt. Biện pháp chăm sóc hỗ trợ an toàn và trực tiếp nhất trong giai đoạn đang xạ trị là hướng dẫn vệ sinh răng miệng kiểm soát mảng bám, giữ ẩm niêm mạc miệng và bổ sung nước bọt nhân tạo. Loại trừ A, B và C: Tuyệt đối không thực hiện thủ thuật xâm lấn thông ống tuyến nước bọt trong khi đang xạ trị vùng tuyến mang tai nên loại ngay A và C; phương án B bỏ sót việc xử trí triệu chứng khô miệng đang làm trầm trọng thêm tình trạng nuốt khó và giảm ăn ngon miệng.",
-        "sourceText": "Bài trình chiếu Chăm sóc bệnh nhân ung thư miệng của ThS.BS Nguyễn Hữu Ân và bài báo Matsuda và cộng sự năm 2022; đối chiếu Chương 15 mục 15.2 và 15.3 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 15: Chăm sóc bệnh nhân ung thư miệng.pptx",
-            "url": "https://drive.google.com/file/d/1qP3hbCqKcFJ3vBipEPKmv6jjfdERrPmG/view"
-          },
-          {
-            "label": "Chương 15: Oral healthcare for oral cancer (Matsuda 2022).pdf",
-            "url": "https://drive.google.com/file/d/1Ce1AyteieR5kOCF_s9PmP9KxVSiqIx6_/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q21",
-        "num": 21,
-        "isSample": true,
-        "tag": "CLO 3 — Ung thư miệng – hàm mặt — Câu gốc 21 bộ 25 câu",
-        "question": "Bệnh nhân nữ 57 tuổi tái khám vì vết loét bờ lưỡi phải xuất hiện 4 tuần. Mười ngày trước vết loét đường kính 12 mm nằm đối diện múi trong răng 46 mẻ sắc; sau khi mài nhẵn múi răng và súc miệng, bệnh nhân giảm đau rõ và vết loét hiện thu nhỏ còn 5 mm, bờ phẳng, đáy sạch, nền mềm, hạch dưới hàm 7 mm mềm di động ấn đau nhẹ. Không hút thuốc, không uống rượu, không nhai trầu. Hướng xử trí phù hợp nhất ở thời điểm này là gì?",
-        "options": [
-          "Làm tế bào học chải, chỉ sinh thiết nếu kết quả bất thường; cách này ít xâm lấn, phù hợp với vết loét đang thu nhỏ.",
-          "Sinh thiết ngay trong lần khám này; loét ở bờ lưỡi đã kéo dài 4 tuần, vượt mốc 2 đến 3 tuần, và có hạch dưới hàm cùng bên.",
-          "Khám lại sau 3 tháng, sinh thiết nếu loét to hơn; loét do chấn thương cần nhiều thời gian để lành và ít có nguy cơ hóa ác.",
-          "Khám lại sau 1 đến 2 tuần, sinh thiết nếu loét chưa lành hẳn; loét đang nhỏ lại rõ sau khi loại bỏ nguyên nhân kích thích."
-        ],
-        "answer": 3,
-        "explanation": "Cơ sở chọn đáp án D: Quy tắc 2 tuần trong lâm sàng ung thư miệng được tính từ thời điểm loại bỏ nguyên nhân kích thích cơ học tại chỗ. Ở ca này, nguyên nhân mẻ múi răng 46 mới được loại bỏ cách đây 10 ngày và vết loét đã thu nhỏ nhanh từ 12 mm xuống 5 mm với nền mềm, đáy sạch, hạch viêm phản ứng mềm di động; do đó hướng xử trí chuẩn là hẹn tái khám sau 1 đến 2 tuần nữa và sinh thiết ngay nếu loét không lành hoàn toàn. Loại trừ A, B và C: Tế bào học chải không thay thế được sinh thiết mô học khi cần loại trừ ung thư; sinh thiết ngay khi loét chấn thương đang lành rất tốt là can thiệp quá mức; hẹn tái khám sau 3 tháng quá muộn và có nguy cơ bỏ sót ung thư nếu tổn thương không lành hẳn.",
-        "sourceText": "Bài giảng Đại cương ung thư miệng hàm mặt của PGS.TS.BS Trần Ngọc Quảng Phi và Ung thư xoang miệng của TS.BS Phan Văn Toàn về nguyên tắc theo dõi vết loét 2 tuần sau loại bỏ kích thích; đối chiếu Chương 9 và Chương 11 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
-            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q22",
-        "num": 22,
-        "isSample": true,
-        "tag": "CLO 2 — Ung thư miệng – hàm mặt — Câu gốc 22 bộ 25 câu",
-        "question": "Bệnh nhân nam 61 tuổi có vết loét 3 cm bờ lưỡi phải phía sau, bờ gồ cao, nền cứng, thâm nhiễm cứng rộng chưa vượt đường giữa, sinh thiết carcinoma tế bào gai. Khi thè lưỡi, lưỡi lệch sang phải, nửa lưỡi phải teo nhẹ và có rung giật bó cơ; cảm giác xúc giác và vị giác hai phần ba trước lưỡi bình thường đều hai bên; không tê môi dưới cằm; há miệng tối đa 41 mm, hàm dưới không lệch; xương hàm dưới bình thường. Nhận định nào về mức độ lan của u phù hợp nhất?",
-        "options": [
-          "U đã tổn thương thần kinh lưỡi phải; đau lan lên tai cùng bên và nói ngọng đều là biểu hiện của tổn thương thần kinh này.",
-          "U đã lan ra sau vào các cơ nhai bên phải; lưỡi lệch và nói ngọng là do hàm dưới vận động hạn chế, đau tai là do co thắt cơ nhai.",
-          "U đã lan sâu trong lưỡi và tổn thương thần kinh hạ thiệt phải; chưa có dấu hiệu tổn thương thần kinh lưỡi.",
-          "U còn khu trú ở bề mặt bờ lưỡi; lưỡi lệch và nói ngọng là do bệnh nhân tránh đau khi cử động, đau tai là đau phản xạ."
-        ],
-        "answer": 2,
-        "explanation": "Cơ sở chọn đáp án C: Tam chứng liệt vận động ngoại biên dây thần kinh hạ thiệt XII bên phải gồm thè lưỡi lệch về bên tổn thương là bên phải, teo cơ nửa lưỡi phải và rung giật bó cơ chứng tỏ khối u đã xâm lấn sâu vào cơ nội tại lưỡi và tổn thương dây thần kinh hạ thiệt phải. Trong khi đó cảm giác xúc giác và vị giác hai phần ba trước lưỡi hoàn toàn bình thường chứng tỏ dây thần kinh lưỡi chưa bị tổn thương. Loại trừ A, B và D: Thần kinh lưỡi chi phối cảm giác chung hai phần ba trước lưỡi chứ không gây teo cơ và rung giật bó cơ; há miệng tối đa 41 mm là bình thường nên loại trừ xâm lấn cơ nhai; teo cơ và rung giật bó cơ là dấu hiệu tổn thương thực thể dây vận động chứ không phải cử động tránh đau.",
-        "sourceText": "Tài liệu Ung thư xoang miệng 2026 của TS.BS Phan Văn Toàn, mục Ung thư lưỡi và triệu chứng xâm lấn dây thần kinh hạ thiệt XII; đối chiếu Chương 11 mục 11.4.2 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 11: Ung thư xoang miệng_2026.pdf",
-            "url": "https://drive.google.com/file/d/1SOoG-7EruEqk8mOs9wvDVl5ddBOBXhNL/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q23",
-        "num": 23,
-        "isSample": true,
-        "tag": "CLO 2 — Hoại tử xương hàm — Câu gốc 23 bộ 25 câu",
-        "question": "Bệnh nhân đang được theo dõi hoại tử xương hàm liên quan đến thuốc MRONJ có biểu hiện đau tăng, sưng và chảy dịch vùng hàm dưới. Dấu hiệu nào gợi ý rõ nhất bệnh đã tiến triển sang giai đoạn 3?",
-        "options": [
-          "Vùng xương lộ không kèm viêm.",
-          "Đường rò ngoài mặt thông với vùng xương bệnh lý.",
-          "Đau âm ỉ vùng xương ổ chưa lộ xương.",
-          "Viêm đỏ khu trú quanh xương lộ trong miệng."
-        ],
-        "answer": 1,
-        "explanation": "Cơ sở chọn đáp án B: Theo bảng phân giai đoạn MRONJ của AAOMS năm 2022, giai đoạn 3 xác định khi có xương lộ hoặc đường rò chạm xương kèm triệu chứng nhiễm trùng cùng ít nhất một dấu hiệu biến chứng nặng như lan vượt ngoài xương ổ răng, tiêu đến bờ dưới xương hàm hay sàn xoang, gãy xương bệnh lý, rò da ngoài mặt, thông miệng xoang hoặc thông miệng mũi. Loại trừ A, C và D: Vùng xương lộ không viêm thuộc giai đoạn 1; đau âm ỉ chưa lộ xương thuộc giai đoạn 0; viêm đỏ khu trú quanh xương lộ trong miệng thuộc giai đoạn 2.",
-        "sourceText": "Tài liệu Hoai tu xuong ham FULLTEXT và Đề cương ôn tập ThS.BS Lâm Vình Phúc, trang 4, bảng phân giai đoạn MRONJ theo AAOMS 2022; đối chiếu Chương 3 mục 3.3.3 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 3: Hoai_tu_xuong_ham_FULLTEXT.pdf",
-            "url": "https://drive.google.com/file/d/1fHEkeJv533PqoZQ_eW0rmZxfFfG8RX3g/view"
-          },
-          {
-            "label": "Đề cương ôn tập BS Phúc.pdf",
-            "url": "https://drive.google.com/file/d/16sIgkhc4WZuki04pCMMhUMtH_HrtoULn/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ]
-      },
-      {
-        "id": "bhm3_25_q24",
-        "num": 24,
-        "isSample": true,
-        "tag": "CLO 1 — Bất cân xứng hàm dưới — Câu gốc 24 bộ 25 câu",
-        "question": "Một bệnh nhân nam 19 tuổi đến khám vì mặt mất cân xứng phát hiện khoảng 1 năm, đường giữa răng dưới lệch phải 1,5 mm, cắn chéo răng sau bên phải. Phim toàn cảnh cho thấy cành lên và lồi cầu bên phải ngắn hơn bên trái; phim cắt lớp khớp thái dương hàm cho thấy chỏm lồi cầu phải lệch khỏi trục tăng trưởng bình thường và có đường gãy cũ. Cành lên bên phải ngắn hơn được giải thích là do nguyên nhân nào?",
-        "options": [
-          "Lồi cầu trái tăng trưởng quá mức, làm cành lên bên trái dài hơn bên phải.",
-          "Chấn thương cũ làm chỏm lồi cầu phải lệch trục, giảm tăng trưởng cành lên bên phải.",
-          "Teo nửa mặt tiến triển bên phải làm giảm kích thước cành lên bên phải.",
-          "Cắn chéo răng sau bên phải làm hàm dưới trượt chức năng sang phải."
-        ],
-        "answer": 1,
-        "explanation": "Cơ sở chọn đáp án B: Phim cắt lớp khớp thái dương hàm chứng minh trực tiếp hình ảnh đường gãy cũ và chỏm lồi cầu phải di lệch khỏi trục tăng trưởng bình thường. Chấn thương gãy lồi cầu thời thơ ấu hoặc thiếu niên dù bệnh nhân không nhớ rõ là nguyên nhân hàng đầu gây giảm hoạt lồi cầu mắc phải, làm suy giảm chiều cao cành lên cùng bên và kéo lệch đường giữa hàm dưới về bên tổn thương là bên phải. Loại trừ A, C và D: Không có tăng trưởng quá mức lồi cầu trái vì bằng chứng tổn thương thực thể nằm ở lồi cầu phải; không có biểu hiện teo mô mềm và xương kiểu hội chứng Parry-Romberg; trượt chức năng đơn thuần không tạo hình ảnh đường gãy cũ và ngắn cành lên thật sự trên phim.",
-        "sourceText": "Tài liệu 3. Bất cân xứng hàm dưới của PGS.TS.BS Trần Ngọc Quảng Phi, mục Giảm hoạt lồi cầu do chấn thương gãy lồi cầu cũ; đối chiếu Chương 8 mục 8.4 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 8: 3. Bất cân xứng hàm dưới.pdf",
-            "url": "https://drive.google.com/file/d/1GTOtjReYMuwh8108TwrstXlNqMTToB-U/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-01.jpg"
-        ]
-      },
-      {
-        "id": "bhm3_25_q25",
-        "num": 25,
-        "isSample": true,
-        "tag": "CLO 4 — Yếu tố nguy cơ ung thư — Câu gốc 25 bộ 25 câu",
-        "question": "Bệnh nhân nam 58 tuổi rát miệng khi ăn cay và há miệng hạn chế tiến triển từ 30 mm xuống 24 mm trong 1 năm. Bệnh nhân đã bỏ thuốc lá sợi trong miếng trầu 1 năm trước nhưng vẫn nhai 5 đến 6 miếng mỗi ngày gồm lá trầu, cau và vôi, ngậm 30 phút mỗi miếng. Khám sờ thấy các dải xơ cứng chạy dọc niêm mạc má hai bên, sinh thiết mô liên kết dưới biểu mô xơ hóa không loạn sản. Nội dung tư vấn phù hợp nhất để hạn chế bệnh tiến triển là gì?",
-        "options": [
-          "Rút ngắn thời gian ngậm và đổi bên sau mỗi miếng, vì xơ hóa chủ yếu ở vùng niêm mạc tiếp xúc kéo dài với miếng trầu.",
-          "Ngưng hẳn cau, vì chất trong cau gây lắng đọng collagen ở niêm mạc; tập há miệng và khám niêm mạc định kỳ.",
-          "Tiếp tục tránh thuốc lá và khám định kỳ, vì thuốc lá là yếu tố chính gây xơ hóa; xơ hóa còn tăng một thời gian rồi tự ổn định.",
-          "Bỏ vôi trong miếng trầu, vì môi trường kiềm là yếu tố chính gây xơ hóa; có thể dùng lá trầu và cau với số lượng ít hơn."
-        ],
-        "answer": 1,
-        "explanation": "Cơ sở chọn đáp án B: Tác nhân sinh bệnh cốt lõi gây xơ hóa dưới niêm mạc miệng là các alkaloid trong hạt cau, chủ yếu là arecoline, kích thích nguyên bào sợi tăng sinh tổng hợp và giảm giáng hóa collagen dẫn đến xơ cứng tiến triển và khít hàm nặng dần dù bệnh nhân đã bỏ thuốc lá. Do đó bắt buộc ngưng hoàn toàn việc nhai cau kết hợp tập vật lý trị liệu há miệng và theo dõi định kỳ phòng chuyển dạng ác tính. Loại trừ A, C và D: Rút ngắn thời gian ngậm hay chỉ bỏ vôi mà vẫn tiếp tục nhai hạt cau không ngăn được quá trình lắng đọng collagen và nguy cơ ung thư hóa; thuốc lá không phải nguyên nhân chính gây xơ hóa dưới niêm mạc miệng và bệnh không tự ổn định nếu tiếp tục nhai cau.",
-        "sourceText": "Tài liệu DEOP3 C11 BS Ân, Phòng chống ung thư miệng của ThS.BS Nguyễn Hữu Ân và IARC Handbook tập 19; đối chiếu Chương 10 mục 10.2.4 và Chương 14 mục 14.2.1 trong Đề cương ôn tập.",
-        "citations": [
-          {
-            "label": "Chương 10: DEOP3_C11_BS Ân.pdf",
-            "url": "https://drive.google.com/file/d/1P8ERp4aWMVW9xGpLG5BtK8x9c8TS9zLT/view"
-          },
-          {
-            "label": "Chương 10: Sang thương tiền ung thư niêm mạc miệng.pdf",
-            "url": "https://drive.google.com/file/d/1BsmMjBeqIfND5Cj-XvvJo9pbLRSqQCr0/view"
-          },
-          {
-            "label": "Chương 14: Phòng chống ung thư miệng.pdf",
-            "url": "https://drive.google.com/file/d/1J2YBySfynWY5WE8TfUlE6GLtE8XIO0jq/view"
-          },
-          {
-            "label": "Chương 14: IARC Handbook 19 (Handbook19-book-final.pdf)",
-            "url": "https://drive.google.com/file/d/1HYS69uhM-nwCy5sB6JnJIQQaaB3xNQjy/view"
-          },
-          {
-            "label": "Đề cương ôn tập Bệnh học miệng - hàm mặt 3.pdf",
-            "url": "https://drive.google.com/file/d/1oVVij4fPEyR2WjJ7jNoW3FJD3mH2P5XW/view"
-          }
-        ],
-        "images": [
-          "assets/bhm3/cau-78.jpg"
         ]
       }
     ]
