@@ -1143,16 +1143,22 @@
 
     // Keyboard shortcuts during quiz
     document.addEventListener('keydown', (e) => {
-      if (!state.activeSession || !$('confirmModal').hidden) return;
+      if (!state.activeSession || !$('confirmModal').hidden || !$('imageLightbox').hidden || !$('loginModal').hidden) return;
       if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
 
       const key = e.key.toUpperCase();
       if (key === 'ARROWLEFT' && state.activeSession.currentIndex > 0) {
+        e.preventDefault();
         state.activeSession.currentIndex -= 1;
         renderQuizQuestion();
-      } else if (key === 'ARROWRIGHT' && state.activeSession.currentIndex < state.activeSession.questions.length - 1) {
-        state.activeSession.currentIndex += 1;
-        renderQuizQuestion();
+      } else if (key === 'ARROWRIGHT' || e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        if (state.activeSession.currentIndex < state.activeSession.questions.length - 1) {
+          state.activeSession.currentIndex += 1;
+          renderQuizQuestion();
+        } else if (e.key === 'Enter') {
+          requestSubmitQuiz();
+        }
       } else {
         let optIdx = LETTERS.indexOf(key);
         if (optIdx < 0 && /^[1-6]$/.test(key)) {
