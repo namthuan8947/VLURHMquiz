@@ -1504,7 +1504,7 @@
           name,
           code,
           $('shuffleQuestions').checked,
-          $('shuffleOptions').checked,
+          false,
           state.selectedMode
         );
       }
@@ -1601,7 +1601,7 @@
         user.name,
         user.code || '',
         $('shuffleQuestions').checked,
-        $('shuffleOptions').checked,
+        false,
         state.selectedMode
       );
     });
@@ -1675,7 +1675,7 @@
         rec.studentName,
         rec.studentCode || '',
         $('shuffleQuestions').checked,
-        $('shuffleOptions').checked,
+        false,
         rec.mode || state.selectedMode
       );
     });
