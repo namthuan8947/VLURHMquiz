@@ -322,13 +322,13 @@
   }
 
   function openLightbox(src) {
-    $('lightboxImg').src = src;
+    $('lightboxMedia').innerHTML = `<img src="${escapeHtml(src)}" alt="Hình minh họa phóng to" />`;
     $('imageLightbox').hidden = false;
   }
 
   function closeLightbox() {
     $('imageLightbox').hidden = true;
-    $('lightboxImg').src = '';
+    $('lightboxMedia').innerHTML = '';
   }
 
   // Navigation
@@ -504,10 +504,9 @@
     const top3 = ranked.slice(0, 3);
     $('lbPodium').innerHTML = top3.map((rec, idx) => {
       const rank = idx + 1;
-      const medal = rank === 1 ? '🥇' : rank === 2 ? '🥈' : '🥉';
       return `
         <div class="podium-card rank-${rank}">
-          <div class="podium-medal" aria-label="Hạng ${rank}">${medal}</div>
+          <div class="podium-medal" aria-label="Hạng ${rank}">#${rank}</div>
           <div class="podium-name">${escapeHtml(rec.studentName)}</div>
           ${rec.studentCode ? `<div class="podium-code">${escapeHtml(rec.studentCode)}</div>` : ''}
           <div class="podium-score">${rec.score10.toFixed(1)} đ</div>
