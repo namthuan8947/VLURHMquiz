@@ -7,8 +7,8 @@
     SOUND: 'vlu_quiz_sound_v1'
   };
 
-  // Dán URL Web App Google Apps Script (kết thúc bằng /exec) để bật Bảng xếp hạng Global
-  const GLOBAL_LEADERBOARD_URL = '';
+  // URL Web App Google Apps Script cho Bảng xếp hạng Global
+  const GLOBAL_LEADERBOARD_URL = 'https://script.google.com/macros/s/AKfycbxyb7cFIX2R0jJxIqu-Q0XbqrhSPWGgppfVP-cS0AVJCo7uhkvkvB_f1sK1iyj6WMNb1A/exec';
 
   const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
   const QUIZZES = Array.isArray(window.VLU_QUIZZES) ? window.VLU_QUIZZES : [];
