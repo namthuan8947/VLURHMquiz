@@ -1861,6 +1861,13 @@ input.input-error {
   font-weight: 600;
 }
 
+.explain-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
 .review-explain {
   margin-top: 10px;
   padding: 10px 12px;
@@ -1870,6 +1877,39 @@ input.input-error {
   font-size: 0.86rem;
   text-align: justify;
   text-justify: inter-word;
+  line-height: 1.5;
+}
+
+.explain-blocks .review-explain {
+  margin-top: 0;
+}
+
+.review-explain.explain-correct {
+  background: var(--success-bg);
+  border: 1px solid var(--success-border);
+  border-left: 3.5px solid var(--success);
+  color: #14532D;
+}
+
+.review-explain.explain-wrong {
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-left: 3.5px solid var(--text-muted);
+  color: var(--text);
+}
+
+.explain-title {
+  font-weight: 700;
+  font-size: 0.82rem;
+  margin-bottom: 4px;
+}
+
+.explain-correct .explain-title {
+  color: var(--success);
+}
+
+.explain-wrong .explain-title {
+  color: var(--vlu-navy);
 }
 
 .review-source {

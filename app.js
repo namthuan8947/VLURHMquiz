@@ -119,6 +119,29 @@
     state.pendingStartAfterLogin = false;
   }
 
+  function renderExplanationHtml(explanation) {
+    if (!explanation) return '';
+    const splitRegex = /(?=(?:Loại trừ|Loại [A-D]\b|Phương án [A-D]\b|Các phương án|Thứ tự các phương án))/;
+    const match = explanation.match(splitRegex);
+    if (!match || match.index <= 0) {
+      return `<div class="review-explain"><strong>Giải thích đáp án đúng:</strong> ${escapeHtml(explanation)}</div>`;
+    }
+    const correctPart = explanation.slice(0, match.index).trim();
+    const wrongPart = explanation.slice(match.index).trim();
+    return `
+      <div class="explain-blocks">
+        <div class="review-explain explain-correct">
+          <div class="explain-title">Giải thích đáp án đúng</div>
+          <div>${escapeHtml(correctPart)}</div>
+        </div>
+        <div class="review-explain explain-wrong">
+          <div class="explain-title">Loại trừ đáp án sai</div>
+          <div>${escapeHtml(wrongPart)}</div>
+        </div>
+      </div>
+    `;
+  }
+
   // Formatting helpers
   function escapeHtml(str) {
     return String(str)
@@ -827,9 +850,7 @@
       fbWrap.hidden = false;
       fbWrap.className = `practice-feedback ${isCorrect ? 'correct' : 'wrong'}`;
 
-      const explainHtml = q.explanation
-        ? `<div class="review-explain"><strong>Giải thích:</strong> ${escapeHtml(q.explanation)}</div>`
-        : '';
+      const explainHtml = renderExplanationHtml(q.explanation);
 
       const citations = Array.isArray(q.citations) ? q.citations : [];
       let sourceHtml = '';
@@ -1040,9 +1061,7 @@
         return `<div class="${classes.join(' ')}"><strong>${LETTERS[optIdx]}.</strong> ${escapeHtml(optText)}${tag}</div>`;
       }).join('');
 
-      const explainHtml = item.explanation
-        ? `<div class="review-explain"><strong>Giải thích:</strong> ${escapeHtml(item.explanation)}</div>`
-        : '';
+      const explainHtml = renderExplanationHtml(item.explanation);
 
       const citations = Array.isArray(item.citations) ? item.citations : [];
       let sourceHtml = '';
