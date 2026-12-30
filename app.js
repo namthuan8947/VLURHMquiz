@@ -119,6 +119,119 @@
     state.pendingStartAfterLogin = false;
   }
 
+  // Highlight range helpers (per-question character offsets)
+  function mergeRanges(ranges) {
+    if (!ranges.length) return [];
+    const sorted = ranges
+      .filter(([s, e]) => e > s)
+      .sort((a, b) => a[0] - b[0]);
+    if (!sorted.length) return [];
+    const merged = [sorted[0].slice()];
+    for (let i = 1; i < sorted.length; i++) {
+      const [s, e] = sorted[i];
+      const last = merged[merged.length - 1];
+      if (s <= last[1]) {
+        last[1] = Math.max(last[1], e);
+      } else {
+        merged.push([s, e]);
+      }
+    }
+    return merged;
+  }
+
+  function toggleHighlightRange(existing, selStart, selEnd) {
+    const selLen = selEnd - selStart;
+    if (selLen <= 0) return existing;
+
+    let overlapLen = 0;
+    for (const [s, e] of existing) {
+      const os = Math.max(s, selStart);
+      const oe = Math.min(e, selEnd);
+      if (oe > os) overlapLen += (oe - os);
+    }
+
+    // If at least 50% of the selected text is already highlighted -> erase highlight on selection
+    if (overlapLen / selLen >= 0.5) {
+      const next = [];
+      for (const [s, e] of existing) {
+        if (e <= selStart || s >= selEnd) {
+          next.push([s, e]);
+        } else {
+          if (s < selStart) next.push([s, selStart]);
+          if (e > selEnd) next.push([selEnd, e]);
+        }
+      }
+      return mergeRanges(next);
+    }
+
+    // Otherwise add & merge highlight
+    return mergeRanges([...existing, [selStart, selEnd]]);
+  }
+
+  function renderHighlightedText(text, ranges) {
+    if (!ranges || !ranges.length) return escapeHtml(text);
+    const merged = mergeRanges(ranges);
+    let html = '';
+    let pos = 0;
+    for (const [s, e] of merged) {
+      const start = Math.max(0, Math.min(s, text.length));
+      const end = Math.max(start, Math.min(e, text.length));
+      if (start > pos) html += escapeHtml(text.slice(pos, start));
+      if (end > start) html += `<mark class="q-hl">${escapeHtml(text.slice(start, end))}</mark>`;
+      pos = end;
+    }
+    if (pos < text.length) html += escapeHtml(text.slice(pos));
+    return html;
+  }
+
+  function getSelectionOffsets(container) {
+    const sel = window.getSelection();
+    if (!sel || sel.isCollapsed || sel.rangeCount === 0) return null;
+    const range = sel.getRangeAt(0);
+    if (!container.contains(range.startContainer) || !container.contains(range.endContainer)) {
+      return null;
+    }
+    const preStart = document.createRange();
+    preStart.selectNodeContents(container);
+    preStart.setEnd(range.startContainer, range.startOffset);
+    const start = preStart.toString().length;
+
+    const preEnd = document.createRange();
+    preEnd.selectNodeContents(container);
+    preEnd.setEnd(range.endContainer, range.endOffset);
+    const end = preEnd.toString().length;
+
+    return end > start ? [start, end] : null;
+  }
+
+  function handleQuestionHighlight() {
+    if (!state.activeSession) return;
+    const container = $('questionText');
+    const offsets = getSelectionOffsets(container);
+    if (!offsets) return;
+
+    const [rawStart, rawEnd] = offsets;
+    const q = state.activeSession.questions[state.activeSession.currentIndex];
+    const selectedStr = q.question.slice(rawStart, rawEnd);
+    if (!selectedStr.trim()) return;
+
+    // Trim leading/trailing whitespace from selection
+    const leadWs = selectedStr.length - selectedStr.trimStart().length;
+    const trailWs = selectedStr.length - selectedStr.trimEnd().length;
+    const start = rawStart + leadWs;
+    const end = rawEnd - trailWs;
+    if (end <= start) return;
+
+    const idx = state.activeSession.currentIndex;
+    const current = state.activeSession.highlights[idx] || [];
+    state.activeSession.highlights[idx] = toggleHighlightRange(current, start, end);
+
+    const sel = window.getSelection();
+    if (sel) sel.removeAllRanges();
+
+    container.innerHTML = renderHighlightedText(q.question, state.activeSession.highlights[idx]);
+  }
+
   function renderExplanationHtml(explanation) {
     if (!explanation) return '';
     const splitRegex = /(?=(?:Loại trừ|Loại [A-D]\b|Phương án [A-D]\b|Các phương án|Thứ tự các phương án))/;
@@ -739,6 +852,7 @@
       questions,
       answers: new Array(questions.length).fill(null),
       flagged: new Array(questions.length).fill(false),
+      highlights: new Array(questions.length).fill(null).map(() => []),
       currentIndex: 0,
       startedAt: Date.now(),
       elapsedSec: 0
@@ -784,7 +898,7 @@
     $('progressFill').style.width = `${pct}%`;
 
     $('questionNumberBadge').textContent = `Câu ${currentIndex + 1} / ${total}`;
-    $('questionText').textContent = q.question;
+    $('questionText').innerHTML = renderHighlightedText(q.question, session.highlights[currentIndex] || []);
 
     const mediaWrap = $('questionMedia');
     if (q.images && q.images.length) {
@@ -1393,6 +1507,12 @@
     $('submitQuizTopBtn').addEventListener('click', requestSubmitQuiz);
     $('submitQuizSideBtn').addEventListener('click', requestSubmitQuiz);
     $('exitQuizBtn').addEventListener('click', handleGoHome);
+
+    // Highlight text in question stem (drag once to highlight, drag again to remove)
+    $('questionText').addEventListener('mouseup', handleQuestionHighlight);
+    $('questionText').addEventListener('touchend', () => {
+      window.setTimeout(handleQuestionHighlight, 10);
+    });
 
     // Keyboard shortcuts during quiz
     document.addEventListener('keydown', (e) => {

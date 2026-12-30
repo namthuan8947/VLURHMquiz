@@ -1289,6 +1289,17 @@ input.input-error {
   line-height: 1.55;
   text-align: justify;
   text-justify: inter-word;
+  user-select: text;
+  cursor: text;
+}
+
+.q-hl {
+  background: #FEF08A;
+  color: inherit;
+  border-radius: 3px;
+  padding: 1px 0;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 .question-media {
