@@ -433,6 +433,41 @@ input.input-error {
   border: 1px solid var(--vlu-red-border);
 }
 
+.mode-switch {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  padding: 5px;
+  border-radius: var(--radius-md);
+  background: var(--vlu-navy-soft);
+  margin-bottom: 16px;
+}
+
+.mode-btn {
+  appearance: none;
+  border: 1.5px solid transparent;
+  background: transparent;
+  color: var(--vlu-navy);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mode-btn:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.mode-btn.active {
+  background: #FFFFFF;
+  color: var(--vlu-red);
+  border-color: var(--vlu-red-border);
+  box-shadow: var(--shadow-sm);
+}
+
 .options-row {
   display: flex;
   flex-wrap: wrap;
@@ -1408,6 +1443,87 @@ input.input-error {
 .option-btn.selected .option-letter {
   background: var(--vlu-red);
   color: #FFFFFF;
+}
+
+.option-btn.is-correct {
+  border-color: var(--success);
+  background: var(--success-bg);
+  color: var(--success);
+  font-weight: 600;
+}
+
+.option-btn.is-correct .option-letter {
+  background: var(--success);
+  color: #FFFFFF;
+}
+
+.option-btn.is-wrong {
+  border-color: var(--danger);
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.option-btn.is-wrong .option-letter {
+  background: var(--danger);
+  color: #FFFFFF;
+}
+
+.option-btn.is-locked {
+  cursor: default;
+}
+
+.practice-feedback {
+  margin: -8px 0 22px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border);
+  background: #FAFBFD;
+  animation: fadeIn 0.18s ease;
+}
+
+.practice-feedback.correct {
+  border-color: var(--success-border);
+  border-left: 4px solid var(--success);
+  background: #F4FBF7;
+}
+
+.practice-feedback.wrong {
+  border-color: var(--danger-border);
+  border-left: 4px solid var(--danger);
+  background: #FEF7F7;
+}
+
+.practice-feedback-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.palette-btn.answered.is-correct {
+  background: var(--success);
+  border-color: var(--success);
+  color: #FFFFFF;
+}
+
+.palette-btn.answered.is-wrong {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #FFFFFF;
+}
+
+.mode-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--vlu-navy-soft);
+  color: var(--vlu-navy);
+  margin-left: 6px;
+  vertical-align: middle;
 }
 
 .option-text {

@@ -12,9 +12,10 @@
   // Application state
   const state = {
     selectedQuizId: QUIZZES[0] ? QUIZZES[0].id : null,
+    selectedMode: 'exam', // 'exam' | 'practice'
     leaderboardQuizId: QUIZZES[0] ? QUIZZES[0].id : null,
     leaderboardMode: 'best',
-    activeSession: null, // { quizId, quizTitle, studentName, studentCode, questions, answers, flagged, currentIndex, startedAt, elapsedSec }
+    activeSession: null, // { quizId, quizTitle, mode, studentName, studentCode, questions, answers, flagged, currentIndex, startedAt, elapsedSec }
     timerId: null,
     viewingRecord: null,
     reviewFilter: 'all',
@@ -699,7 +700,7 @@
     return prepared;
   }
 
-  function startQuiz(quizId, studentName, studentCode, shuffleQ, shuffleOpt) {
+  function startQuiz(quizId, studentName, studentCode, shuffleQ, shuffleOpt, mode = 'exam') {
     const quiz = QUIZZES.find((q) => q.id === quizId);
     if (!quiz) return;
 
@@ -709,6 +710,7 @@
     state.activeSession = {
       quizId: quiz.id,
       quizTitle: quiz.title,
+      mode: mode === 'practice' ? 'practice' : 'exam',
       studentName,
       studentCode,
       questions,
@@ -719,10 +721,11 @@
       elapsedSec: 0
     };
 
+    const modeSuffix = state.activeSession.mode === 'practice' ? ' • Tập luyện' : '';
     $('quizTitleDisplay').textContent = quiz.title;
-    $('quizStudentDisplay').textContent = studentCode
+    $('quizStudentDisplay').textContent = (studentCode
       ? `Thí sinh: ${studentName} (${studentCode})`
-      : `Thí sinh: ${studentName}`;
+      : `Thí sinh: ${studentName}`) + modeSuffix;
     $('examTimer').textContent = '00:00';
 
     state.timerId = window.setInterval(() => {
@@ -782,13 +785,25 @@
     flagBtn.setAttribute('aria-pressed', String(isFlagged));
     $('flagQuestionLabel').textContent = isFlagged ? 'Đã đánh dấu' : 'Đánh dấu xem lại';
 
+    const isPractice = session.mode === 'practice';
+    const userAns = answers[currentIndex];
+    const revealed = isPractice && userAns !== null;
+
     const optionsList = $('optionsList');
     optionsList.innerHTML = q.options.map((optText, idx) => {
-      const selected = answers[currentIndex] === idx;
+      const selected = userAns === idx;
+      const classes = ['option-btn'];
+      if (revealed) {
+        classes.push('is-locked');
+        if (idx === q.answer) classes.push('is-correct');
+        else if (selected) classes.push('is-wrong');
+      } else if (selected) {
+        classes.push('selected');
+      }
       return `
         <button
           type="button"
-          class="option-btn ${selected ? 'selected' : ''}"
+          class="${classes.join(' ')}"
           role="radio"
           aria-checked="${selected}"
           data-opt-index="${idx}"
@@ -804,6 +819,46 @@
         selectOption(Number(btn.dataset.optIndex));
       });
     });
+
+    // Immediate feedback box in Practice mode
+    const fbWrap = $('practiceFeedback');
+    if (revealed) {
+      const isCorrect = userAns === q.answer;
+      fbWrap.hidden = false;
+      fbWrap.className = `practice-feedback ${isCorrect ? 'correct' : 'wrong'}`;
+
+      const explainHtml = q.explanation
+        ? `<div class="review-explain"><strong>Giải thích:</strong> ${escapeHtml(q.explanation)}</div>`
+        : '';
+
+      const citations = Array.isArray(q.citations) ? q.citations : [];
+      let sourceHtml = '';
+      if (q.sourceText || citations.length) {
+        const linksHtml = citations.length
+          ? `<div class="citation-links">${citations.map((c) => `
+              <a class="citation-chip" href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer" title="Mở file trên Google Drive">
+                <span>${escapeHtml(c.label)}</span> ↗
+              </a>`).join('')}</div>`
+          : '';
+        sourceHtml = `
+          <div class="review-source">
+            ${q.sourceText ? `<div class="review-source-text"><strong>Nguồn trích dẫn:</strong> ${escapeHtml(q.sourceText)}</div>` : ''}
+            ${linksHtml}
+          </div>
+        `;
+      }
+
+      fbWrap.innerHTML = `
+        <div class="practice-feedback-head">
+          <span class="review-status ${isCorrect ? 'correct' : 'wrong'}">${isCorrect ? 'Chính xác' : `Chưa đúng — Đáp án đúng: ${LETTERS[q.answer]}`}</span>
+        </div>
+        ${explainHtml}
+        ${sourceHtml}
+      `;
+    } else {
+      fbWrap.hidden = true;
+      fbWrap.innerHTML = '';
+    }
 
     $('prevQuestionBtn').disabled = currentIndex === 0;
     const nextBtn = $('nextQuestionBtn');
@@ -822,10 +877,16 @@
     const session = state.activeSession;
     if (!session) return;
 
+    const isPractice = session.mode === 'practice';
     const palette = $('questionPalette');
-    palette.innerHTML = session.questions.map((_, idx) => {
+    palette.innerHTML = session.questions.map((q, idx) => {
       const classes = ['palette-btn'];
-      if (session.answers[idx] !== null) classes.push('answered');
+      if (session.answers[idx] !== null) {
+        classes.push('answered');
+        if (isPractice) {
+          classes.push(session.answers[idx] === q.answer ? 'is-correct' : 'is-wrong');
+        }
+      }
       if (idx === session.currentIndex) classes.push('current');
       if (session.flagged[idx]) classes.push('flagged');
       return `<button type="button" class="${classes.join(' ')}" data-q-index="${idx}" aria-label="Câu ${idx + 1}">${idx + 1}</button>`;
@@ -841,7 +902,11 @@
 
   function selectOption(optIndex) {
     if (!state.activeSession) return;
-    state.activeSession.answers[state.activeSession.currentIndex] = optIndex;
+    const idx = state.activeSession.currentIndex;
+    if (state.activeSession.mode === 'practice' && state.activeSession.answers[idx] !== null) {
+      return;
+    }
+    state.activeSession.answers[idx] = optIndex;
     renderQuizQuestion();
   }
 
@@ -890,6 +955,7 @@
       id: `rec_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
       quizId: session.quizId,
       quizTitle: session.quizTitle,
+      mode: session.mode || 'exam',
       studentName: session.studentName,
       studentCode: session.studentCode,
       correctCount,
@@ -1060,7 +1126,7 @@
       return `
         <div class="history-item">
           <div class="history-main">
-            <h4>${escapeHtml(student)} — ${escapeHtml(rec.quizTitle)}</h4>
+            <h4>${escapeHtml(student)} — ${escapeHtml(rec.quizTitle)}${rec.mode === 'practice' ? '<span class="mode-tag">Tập luyện</span>' : ''}</h4>
             <div class="history-meta">
               <span>Đúng: <strong>${rec.correctCount}/${rec.totalQuestions}</strong></span>
               <span>Thời gian: <strong class="mono">${formatDuration(rec.durationSec)}</strong></span>
@@ -1179,7 +1245,8 @@
           name,
           code,
           $('shuffleQuestions').checked,
-          $('shuffleOptions').checked
+          $('shuffleOptions').checked,
+          state.selectedMode
         );
       }
     });
@@ -1247,6 +1314,18 @@
       showView('history');
     });
 
+    // Quiz mode switch (Exam vs Practice)
+    document.querySelectorAll('#quizModeSwitch .mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.selectedMode = btn.dataset.mode;
+        document.querySelectorAll('#quizModeSwitch .mode-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-checked', String(active));
+        });
+      });
+    });
+
     // Start quiz form
     $('startQuizForm').addEventListener('submit', (e) => {
       e.preventDefault();
@@ -1263,7 +1342,8 @@
         user.name,
         user.code || '',
         $('shuffleQuestions').checked,
-        $('shuffleOptions').checked
+        $('shuffleOptions').checked,
+        state.selectedMode
       );
     });
 
@@ -1334,7 +1414,8 @@
         rec.studentName,
         rec.studentCode || '',
         $('shuffleQuestions').checked,
-        $('shuffleOptions').checked
+        $('shuffleOptions').checked,
+        rec.mode || state.selectedMode
       );
     });
 

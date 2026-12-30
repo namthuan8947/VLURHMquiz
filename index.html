@@ -67,6 +67,15 @@
               <div id="quizList" class="quiz-selector" role="radiogroup" aria-label="Danh sách đề trắc nghiệm"></div>
             </div>
 
+            <div class="mode-switch" id="quizModeSwitch" role="radiogroup" aria-label="Chế độ làm bài">
+              <button type="button" class="mode-btn active" data-mode="exam" aria-checked="true">
+                Kiểm tra
+              </button>
+              <button type="button" class="mode-btn" data-mode="practice" aria-checked="false">
+                Tập luyện
+              </button>
+            </div>
+
             <div class="options-row">
               <label class="checkbox-label">
                 <input type="checkbox" id="shuffleQuestions" />
@@ -151,6 +160,8 @@
           <div class="question-media" id="questionMedia" hidden></div>
 
           <div class="options-list" id="optionsList" role="radiogroup" aria-label="Các phương án trả lời"></div>
+
+          <div class="practice-feedback" id="practiceFeedback" hidden></div>
 
           <div class="question-footer">
             <button type="button" class="btn btn-secondary" id="prevQuestionBtn">
@@ -377,7 +388,7 @@
     </section>
   </main>
 
-  <div class="app-version" aria-label="Phiên bản ứng dụng">v1.0.0</div>
+  <div class="app-version" aria-label="Phiên bản ứng dụng">v1.1.0</div>
 
   <!-- Confirm Modal -->
   <div class="modal-backdrop" id="confirmModal" hidden>
