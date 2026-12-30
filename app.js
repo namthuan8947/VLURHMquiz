@@ -3,7 +3,8 @@
 
   const STORAGE_KEYS = {
     HISTORY: 'vlu_quiz_history_v1',
-    LAST_USER: 'vlu_quiz_last_user_v1'
+    LAST_USER: 'vlu_quiz_last_user_v1',
+    SOUND: 'vlu_quiz_sound_v1'
   };
 
   const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -34,6 +35,113 @@
     stats: $('viewStats'),
     history: $('viewHistory')
   };
+
+  // Web Audio lightweight sound effects (zero external files)
+  let audioCtx = null;
+
+  function loadSoundEnabled() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.SOUND);
+      return raw === null ? true : raw === '1';
+    } catch {
+      return true;
+    }
+  }
+
+  let soundEnabled = loadSoundEnabled();
+
+  function setSoundEnabled(enabled) {
+    soundEnabled = Boolean(enabled);
+    try {
+      localStorage.setItem(STORAGE_KEYS.SOUND, soundEnabled ? '1' : '0');
+    } catch {
+      // ignore
+    }
+    renderSoundToggle();
+  }
+
+  function renderSoundToggle() {
+    const btn = $('soundToggleBtn');
+    if (!btn) return;
+    btn.classList.toggle('is-muted', !soundEnabled);
+    btn.setAttribute('aria-pressed', String(soundEnabled));
+    btn.title = soundEnabled ? 'Âm thanh: Bật' : 'Âm thanh: Tắt';
+    $('soundIconOn').hidden = !soundEnabled;
+    $('soundIconOff').hidden = soundEnabled;
+  }
+
+  function ensureAudioCtx() {
+    if (!soundEnabled) return null;
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return null;
+    if (!audioCtx) audioCtx = new Ctx();
+    if (audioCtx.state === 'suspended') {
+      audioCtx.resume().catch(() => {});
+    }
+    return audioCtx;
+  }
+
+  function playTone(freq, durationSec, type = 'sine', volume = 0.08, delaySec = 0) {
+    const ctx = ensureAudioCtx();
+    if (!ctx) return;
+    const now = ctx.currentTime + delaySec;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, now);
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.exponentialRampToValueAtTime(volume, now + 0.01);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(now);
+    osc.stop(now + durationSec + 0.01);
+  }
+
+  function playSound(kind) {
+    if (!soundEnabled) return;
+    if (kind === 'select') {
+      playTone(540, 0.055, 'sine', 0.06, 0);
+    } else if (kind === 'nav') {
+      playTone(420, 0.04, 'sine', 0.045, 0);
+    } else if (kind === 'correct') {
+      playTone(523.25, 0.09, 'triangle', 0.09, 0);
+      playTone(659.25, 0.14, 'triangle', 0.09, 0.075);
+    } else if (kind === 'wrong') {
+      playTone(260, 0.09, 'triangle', 0.08, 0);
+      playTone(205, 0.14, 'triangle', 0.08, 0.08);
+    } else if (kind === 'finishGood') {
+      playTone(523.25, 0.09, 'triangle', 0.08, 0);
+      playTone(659.25, 0.09, 'triangle', 0.08, 0.08);
+      playTone(783.99, 0.18, 'triangle', 0.09, 0.16);
+    } else if (kind === 'finishLow') {
+      playTone(349.23, 0.11, 'sine', 0.07, 0);
+      playTone(293.66, 0.16, 'sine', 0.07, 0.1);
+    }
+  }
+
+  function scrollToQuestionTop() {
+    const card = document.querySelector('.question-card');
+    if (!card) return;
+    const header = document.querySelector('.site-header');
+    const headerH = header ? header.getBoundingClientRect().height : 64;
+    const cardTop = card.getBoundingClientRect().top + window.scrollY;
+    const targetY = Math.max(0, cardTop - headerH - 12);
+    // On mobile always bring question stem into view; on desktop scroll up if above viewport
+    if (window.innerWidth <= 860 || window.scrollY > targetY) {
+      window.scrollTo({ top: targetY, behavior: 'smooth' });
+    }
+  }
+
+  function goToQuestion(nextIndex) {
+    if (!state.activeSession) return;
+    const total = state.activeSession.questions.length;
+    if (nextIndex < 0 || nextIndex >= total) return;
+    state.activeSession.currentIndex = nextIndex;
+    playSound('nav');
+    renderQuizQuestion();
+    scrollToQuestionTop();
+  }
 
   // Storage helpers
   function loadHistory() {
@@ -872,6 +980,7 @@
 
     renderQuizQuestion();
     showView('quiz');
+    playSound('nav');
   }
 
   function stopTimer() {
@@ -1028,8 +1137,7 @@
 
     palette.querySelectorAll('.palette-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        state.activeSession.currentIndex = Number(btn.dataset.qIndex);
-        renderQuizQuestion();
+        goToQuestion(Number(btn.dataset.qIndex));
       });
     });
   }
@@ -1041,6 +1149,12 @@
       return;
     }
     state.activeSession.answers[idx] = optIndex;
+    if (state.activeSession.mode === 'practice') {
+      const q = state.activeSession.questions[idx];
+      playSound(optIndex === q.answer ? 'correct' : 'wrong');
+    } else {
+      playSound('select');
+    }
     renderQuizQuestion();
   }
 
@@ -1107,6 +1221,7 @@
     state.activeSession = null;
     renderHomeStatsAndRecent();
     openResultView(record);
+    playSound(record.score10 >= 5 ? 'finishGood' : 'finishLow');
   }
 
   // Result & Review View
@@ -1346,6 +1461,11 @@
 
     $('navHomeBtn').addEventListener('click', handleGoHome);
 
+    $('soundToggleBtn').addEventListener('click', () => {
+      setSoundEnabled(!soundEnabled);
+      if (soundEnabled) playSound('select');
+    });
+
     // Basic login controls
     $('openLoginBtn').addEventListener('click', () => openLoginModal(false));
     $('editProfileBtn').addEventListener('click', () => openLoginModal(false));
@@ -1489,15 +1609,13 @@
 
     $('prevQuestionBtn').addEventListener('click', () => {
       if (!state.activeSession || state.activeSession.currentIndex <= 0) return;
-      state.activeSession.currentIndex -= 1;
-      renderQuizQuestion();
+      goToQuestion(state.activeSession.currentIndex - 1);
     });
 
     $('nextQuestionBtn').addEventListener('click', () => {
       if (!state.activeSession) return;
       if (state.activeSession.currentIndex < state.activeSession.questions.length - 1) {
-        state.activeSession.currentIndex += 1;
-        renderQuizQuestion();
+        goToQuestion(state.activeSession.currentIndex + 1);
       } else {
         requestSubmitQuiz();
       }
@@ -1521,13 +1639,11 @@
       const key = e.key.toUpperCase();
       if (key === 'ARROWLEFT' && state.activeSession.currentIndex > 0) {
         e.preventDefault();
-        state.activeSession.currentIndex -= 1;
-        renderQuizQuestion();
+        goToQuestion(state.activeSession.currentIndex - 1);
       } else if (key === 'ARROWRIGHT' || e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
         if (state.activeSession.currentIndex < state.activeSession.questions.length - 1) {
-          state.activeSession.currentIndex += 1;
-          renderQuizQuestion();
+          goToQuestion(state.activeSession.currentIndex + 1);
         } else if (e.key === 'Enter') {
           requestSubmitQuiz();
         }
@@ -1621,6 +1737,7 @@
 
   // Init
   function init() {
+    renderSoundToggle();
     renderAuthHeader();
     renderQuizSelector();
     renderHomeStatsAndRecent();

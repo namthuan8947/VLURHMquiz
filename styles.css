@@ -117,6 +117,34 @@ select:focus-visible,
   gap: 8px;
 }
 
+.sound-toggle-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.sound-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.sound-toggle-btn.is-muted {
+  opacity: 0.6;
+}
+
+.sound-toggle-btn svg[hidden] {
+  display: none;
+}
+
 .auth-login-btn {
   appearance: none;
   border: 1.5px solid rgba(255, 255, 255, 0.28);
@@ -2189,7 +2217,7 @@ input.input-error {
   }
 
   .auth-user-box {
-    width: 100%;
+    flex: 1;
     justify-content: space-between;
   }
 
