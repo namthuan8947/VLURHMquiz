@@ -7,6 +7,9 @@
     SOUND: 'vlu_quiz_sound_v1'
   };
 
+  // Dán URL Web App Google Apps Script (kết thúc bằng /exec) để bật Bảng xếp hạng Global
+  const GLOBAL_LEADERBOARD_URL = '';
+
   const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
   const QUIZZES = Array.isArray(window.VLU_QUIZZES) ? window.VLU_QUIZZES : [];
 
@@ -16,6 +19,8 @@
     selectedMode: 'exam', // 'exam' | 'practice'
     leaderboardQuizId: QUIZZES[0] ? QUIZZES[0].id : null,
     leaderboardMode: 'best',
+    globalLeaderboardRecords: null,
+    globalLeaderboardLoading: false,
     activeSession: null, // { quizId, quizTitle, mode, studentName, studentCode, questions, answers, flagged, currentIndex, startedAt, elapsedSec }
     timerId: null,
     viewingRecord: null,
@@ -537,6 +542,76 @@
     });
   }
 
+  // Global Leaderboard sync (Google Apps Script Web App)
+  async function submitGlobalScore(record) {
+    if (!GLOBAL_LEADERBOARD_URL) return;
+    try {
+      const payload = {
+        id: record.id,
+        quizId: record.quizId,
+        quizTitle: record.quizTitle,
+        mode: record.mode || 'exam',
+        studentName: record.studentName,
+        studentCode: record.studentCode || '',
+        correctCount: record.correctCount,
+        totalQuestions: record.totalQuestions,
+        score10: record.score10,
+        durationSec: record.durationSec,
+        completedAt: record.completedAt
+      };
+      await fetch(GLOBAL_LEADERBOARD_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      });
+      state.globalLeaderboardRecords = null;
+    } catch (err) {
+      console.warn('Không thể đồng bộ điểm lên bảng xếp hạng Global:', err);
+    }
+  }
+
+  async function fetchGlobalLeaderboard(forceRefresh = false) {
+    if (!GLOBAL_LEADERBOARD_URL) return null;
+    if (!forceRefresh && Array.isArray(state.globalLeaderboardRecords)) {
+      return state.globalLeaderboardRecords;
+    }
+    state.globalLeaderboardLoading = true;
+    const refreshBtn = $('lbRefreshBtn');
+    if (refreshBtn) {
+      refreshBtn.hidden = false;
+      refreshBtn.disabled = true;
+      refreshBtn.textContent = 'Đang tải...';
+    }
+    try {
+      const res = await fetch(`${GLOBAL_LEADERBOARD_URL}?t=${Date.now()}`, { method: 'GET' });
+      const data = await res.json();
+      if (data && data.ok && Array.isArray(data.records)) {
+        state.globalLeaderboardRecords = data.records;
+      }
+    } catch (err) {
+      console.warn('Không thể tải bảng xếp hạng Global:', err);
+    } finally {
+      state.globalLeaderboardLoading = false;
+      if (refreshBtn) {
+        refreshBtn.disabled = false;
+        refreshBtn.textContent = 'Làm mới';
+      }
+    }
+    return state.globalLeaderboardRecords;
+  }
+
+  function mergeLeaderboardRecords(localRecords, globalRecords) {
+    if (!Array.isArray(globalRecords)) return localRecords;
+    const byId = new Map();
+    globalRecords.forEach((r) => {
+      if (r && r.id) byId.set(r.id, r);
+    });
+    localRecords.forEach((r) => {
+      if (r && r.id) byId.set(r.id, r);
+    });
+    return Array.from(byId.values());
+  }
+
   // Leaderboard View
   function compareAttempts(a, b) {
     if (b.score10 !== a.score10) return b.score10 - a.score10;
@@ -546,9 +621,23 @@
     return new Date(a.completedAt).getTime() - new Date(b.completedAt).getTime();
   }
 
-  function renderLeaderboardView(focusQuizId) {
-    const history = loadHistory();
+  function renderLeaderboardView(focusQuizId, forceRefresh = false) {
+    const localHistory = loadHistory();
+    const localIdSet = new Set(localHistory.map((r) => r.id));
     updateHeaderBadge();
+
+    const refreshBtn = $('lbRefreshBtn');
+    if (refreshBtn) refreshBtn.hidden = !GLOBAL_LEADERBOARD_URL;
+
+    if (GLOBAL_LEADERBOARD_URL && (forceRefresh || state.globalLeaderboardRecords === null) && !state.globalLeaderboardLoading) {
+      fetchGlobalLeaderboard(forceRefresh).then(() => {
+        if (views.leaderboard.classList.contains('active')) {
+          renderLeaderboardView(state.leaderboardQuizId, false);
+        }
+      });
+    }
+
+    const history = mergeLeaderboardRecords(localHistory, state.globalLeaderboardRecords);
 
     // Build list of quizzes (current quizzes + any archived quizId present in history)
     const quizList = QUIZZES.map((q) => ({ id: q.id, title: q.title }));
@@ -637,6 +726,7 @@
       const recKey = `${(rec.studentName || '').trim().toLowerCase()}|${(rec.studentCode || '').trim().toLowerCase()}`;
       const isMe = Boolean(currentKey && recKey === currentKey);
       const rankClass = rank <= 3 ? `r${rank}` : '';
+      const canReview = localIdSet.has(rec.id);
       return `
         <tr class="${isMe ? 'is-me' : ''}">
           <td><span class="lb-rank-badge ${rankClass}">#${rank}</span></td>
@@ -653,7 +743,7 @@
           <td><strong>${rec.correctCount}</strong> / ${rec.totalQuestions}</td>
           <td class="mono">${formatDuration(rec.durationSec)}</td>
           <td class="muted-small">${formatDateTime(rec.completedAt)}</td>
-          <td><button type="button" class="btn btn-secondary btn-sm" data-lb-view="${escapeHtml(rec.id)}">Xem bài</button></td>
+          <td>${canReview ? `<button type="button" class="btn btn-secondary btn-sm" data-lb-view="${escapeHtml(rec.id)}">Xem bài</button>` : ''}</td>
         </tr>
       `;
     }).join('');
@@ -1224,6 +1314,7 @@
     const history = loadHistory();
     history.unshift(record);
     saveHistory(history);
+    submitGlobalScore(record);
 
     state.activeSession = null;
     renderHomeStatsAndRecent();
@@ -1535,6 +1626,10 @@
         state.leaderboardMode = pill.dataset.lbMode;
         renderLeaderboardView();
       });
+    });
+
+    $('lbRefreshBtn').addEventListener('click', () => {
+      renderLeaderboardView(state.leaderboardQuizId, true);
     });
 
     $('navStatsBtn').addEventListener('click', () => {
