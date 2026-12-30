@@ -194,6 +194,12 @@
     return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
   }
 
+  function syncHeaderHeightVar() {
+    const header = document.querySelector('.site-header');
+    if (!header) return;
+    document.documentElement.style.setProperty('--header-h', `${Math.ceil(header.getBoundingClientRect().height)}px`);
+  }
+
   function renderAuthHeader() {
     const user = loadLastUser();
     const loggedIn = Boolean(user && user.name);
@@ -203,6 +209,7 @@
       $('authAvatar').textContent = getInitials(user.name);
       $('authUserName').textContent = user.code ? `${user.name} (${user.code})` : user.name;
     }
+    syncHeaderHeightVar();
   }
 
   function openLoginModal(forStartQuiz = false) {
@@ -1739,6 +1746,8 @@
   function init() {
     renderSoundToggle();
     renderAuthHeader();
+    syncHeaderHeightVar();
+    window.addEventListener('resize', syncHeaderHeightVar);
     renderQuizSelector();
     renderHomeStatsAndRecent();
     bindEvents();
